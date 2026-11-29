@@ -1069,8 +1069,9 @@ html body section#experts div#economy.biz p.bz2-k{color:#253e38!important;font-s
 
 <div class="pj-bar"><a class="pj-cta" href="#support">Sign the petition</a><span class="pj"><button type="button" class="pj-btn" id="pj-toggle" aria-expanded="false" aria-controls="pj-panel"><span class="pj-bt">What is day-one job protection, and how does it differ from government paid parental leave?</span><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M8 3v10M3 8h10" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg></button><span class="pj-panel" id="pj-panel"><span class="pj-row"><span class="pj-h">Job protection</span><span class="pj-p">A legal <u>right</u> to take time off and to return to your job afterwards. You only get it after 12 months with the same employer.</span></span><span class="pj-row"><span class="pj-h">Paid parental leave</span><span class="pj-p">A government <u>payment</u> while you&rsquo;re off work. You qualify if you worked one day a week for <a href="docs/submission-27-heron-baird.pdf" target="_blank" rel="noopener" class="stat-link">10&nbsp;of&nbsp;the&nbsp;13&nbsp;months</a> before the birth.</span></span><span class="pj-row pj-gap"><span class="pj-p">So a woman can qualify for the payment and still have no right to take the leave.</span></span></span></span></div>
 <style>
-.pj-bar{display:flex;flex-wrap:wrap;align-items:center;column-gap:clamp(16px,2vw,28px);padding-inline:32px;padding-bottom:clamp(40px,5vw,84px);background:#f5e9d7;color:#fff;margin:0;position:relative;z-index:2}
-.pj-bar::before{content:"";position:absolute;inset:0;z-index:-1;background:#000;border-bottom-right-radius:100% clamp(40px,5vw,84px)}
+.pj-bar{--pjpad:32px;--pjw:clamp(36px,4.5vw,76px);display:flex;flex-wrap:wrap;align-items:center;column-gap:clamp(16px,2vw,28px);padding-inline:var(--pjpad);padding-top:var(--pjw);background:#000;color:#fff;margin:-1px 0 0;position:relative;z-index:2}
+/* the white "Only Australia" box ends in a long curve that sweeps down into the black bar */
+.pj-bar::after{content:"";position:absolute;top:-10px;left:0;right:var(--pjpad);height:calc(var(--pjw) + 10px);z-index:-1;background:#fff;border-bottom-left-radius:100% var(--pjw)}
 .pj-bar .pj{display:contents}
 .pj-bar .pj-cta{display:inline-block;flex:0 0 auto;margin:clamp(14px,1.6vw,20px) 0;background:#e6be70;color:#253e38;text-decoration:none;font:800 clamp(15px,1.3vw,18px)/1.2 "Inter","Helvetica Neue",Arial,sans-serif;padding:13px 26px;border-radius:999px;max-width:100%;box-sizing:border-box}
 .pj-bar .pj-cta:hover{background:#f0cf8f}
@@ -1089,7 +1090,7 @@ html:not(.acc-js) .pj-bar .pj-panel,.pj-bar .pj.pj-open .pj-panel{display:grid;g
 .pj-bar .pj-p u{text-decoration:none;font-weight:800;color:#fff}
 .pj-bar .pj-p a{color:#fff;text-decoration:underline}
 .pj-bar .pj-gap .pj-p{font-weight:800;color:#fff}
-@media (min-width:1201px) and (max-width:1499px){.pj-bar{padding-inline:calc((100vw - 1035px)/2)}}@media (min-width:1500px){.pj-bar{padding-inline:max(32px,calc((100vw - 1496px)/2))}}@media (max-width:760px){.pj-bar{padding-inline:18px}}@media (max-width:760px){.pj-bar .pj-panel{grid-template-columns:1fr!important}}
+@media (min-width:1201px) and (max-width:1499px){.pj-bar{--pjpad:calc((100vw - 1035px)/2)}}@media (min-width:1500px){.pj-bar{--pjpad:max(32px,calc((100vw - 1496px)/2))}}@media (max-width:760px){.pj-bar{--pjpad:18px;padding-top:0}.pj-bar::after{display:none}}@media (max-width:760px){.pj-bar .pj-panel{grid-template-columns:1fr!important}}
 @media(prefers-reduced-motion:reduce){.pj-bar .pj-btn svg{transition:none}}
 </style>
 <div class="stat6-band"><div class="stat6-in"><div class="s6-box"><em>More than</em><b>1 in 6</b></div><p id="fn-1a"><strong>employed Australian women have been in their job for less than 12 months</strong>.</p></div></div>
