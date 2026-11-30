@@ -1014,7 +1014,7 @@ html body section#experts div#economy.biz p.bz2-k{color:#253e38!important;font-s
 <path d="M 616.7877763671875 220.42085595703125 Q 634.9135172363281 201.4319845703125 653.0392581054687 220.42085595703125" stroke-width="10.6679052734375"/><path d="M 722.0896995117187 220.42085595703125 Q 703.9639586425781 201.4319845703125 685.8382177734375 220.42085595703125" stroke-width="10.6679052734375"/>
 <path d="M 643.5448224121093 263.5773818359375 Q 669.4387379394531 241.13598837890626 695.3326534667968 263.5773818359375" stroke-width="10.6679052734375"/>
 </g></svg></a>
-   <nav class="nav" aria-label="Page sections"><a href="#statement">Australia&rsquo;s 12-month test</a><a href="#problem">How we compare</a><a href="#experts">How it hurts women</a><a href="#economy"><span>The business case<span class="nav-more"> for change</span></span></a><a class="nav-cta" href="#support">Share your story or support</a><a href="#source">Sources and experts</a></nav>
+   <nav class="nav" aria-label="Page sections"><a href="#statement">Australia&rsquo;s 12-month test</a><a href="#problem">How we compare</a><a href="#experts">How it hurts women</a><a href="#economy">The business case</a><a class="nav-cta" href="#support">Share your story</a><a href="#source">Sources and experts</a></nav>
   </div>
  </div>
  <div class="hero3-grid">
@@ -2156,6 +2156,11 @@ html body #statement .cmp .cmp-9{background:#fff!important}
 html body h1.hero-line,html body h1.hero-line .hu{color:#000!important}
 /* hero intro sentence in black */
 html body #statement .hero-sub,html body #statement .hero-sub strong{color:#000!important}
+/* header pills: always six equal pills, one line each */
+@media (min-width:861px){
+html body header#top .topbar .nav{container-type:inline-size}
+html body header#top .topbar .nav a[href]{white-space:nowrap!important;font-size:clamp(11px,1.8cqw,16px)!important;min-height:0!important;height:auto!important;padding-top:.7em!important;padding-bottom:.7em!important;line-height:1.2!important;display:flex!important;align-items:center!important;justify-content:center!important;text-align:center!important}
+}
 </style>
 <script>/* "What's the difference..." box is exactly as wide as "baby is due." above it */(function(){function w(){try{var pj=document.querySelector('section#experts p.lead.lead-b .lb-r .pj'),d=document.querySelector('section#experts p.lead.lead-b .lb-r strong > span');if(!pj||!d)return;if(innerWidth<761){pj.style.removeProperty('width');return}pj.style.removeProperty('width');var r=document.createRange();r.selectNodeContents(d);var x=r.getBoundingClientRect().right-pj.getBoundingClientRect().left;if(x>200)pj.style.setProperty('width',Math.round(x)+'px','important')}catch(e){}}document.addEventListener('DOMContentLoaded',function(){w();setTimeout(w,400);setTimeout(w,1400)});addEventListener('load',w);addEventListener('resize',w);if(document.fonts&&document.fonts.ready)document.fonts.ready.then(w)})();</script>
 <script>/* signature counter: reads signatures.json ({"count":N,"min_to_show":M}); hidden until count reaches min_to_show */(function(){var el=document.getElementById('pt-count');if(!el||!window.fetch)return;fetch('signatures.json',{cache:'no-cache'}).then(function(r){return r.ok?r.json():null}).then(function(d){if(!d)return;var n=parseInt(d.count,10),m=parseInt(d.min_to_show,10);if(isNaN(n)||n<1||n<(isNaN(m)?1:m))return;el.innerHTML='<strong>'+n.toLocaleString('en-AU')+'</strong> '+(n===1?'person has':'people have')+' signed';el.hidden=false}).catch(function(){})})();</script>
