@@ -2420,6 +2420,13 @@ html body #support .pt-btn{background:#f5e9d7!important;color:#253e38!important}
 html body #support .pt-btn:hover{background:#fff!important}
 html body #support .pt-count{background:#f5e9d7!important;color:#253e38!important}
 @media (min-width:861px){html body #support .pt-card .ask-d summary{font-size:clamp(15px,1.28vw,19px)!important;gap:12px}}@media (min-width:1200px){html body #support .pt-card .ask-d summary .ask-t{white-space:nowrap}}
+@media (min-width:861px){html body #support .pt-card{grid-template-columns:auto minmax(0,1fr)!important;grid-template-areas:"logo head" "asks asks";column-gap:clamp(28px,3vw,48px)!important;row-gap:clamp(18px,2vw,28px)!important;align-items:center!important}
+html body #support .pt-lcol{grid-area:logo}
+html body #support .ask-col{display:contents!important}
+html body #support .ask-col h2.t{grid-area:head;align-self:center}
+html body #support .ask-col .ask-acc{grid-area:asks;width:100%}
+html body #support .pt-card .ask-d summary{font-size:clamp(16px,1.5vw,22px)!important}}
+@media (min-width:861px){html body #support .pt-lcol{margin-left:0!important}}
 </style>
 <script>/* "What's the difference..." box is exactly as wide as "baby is due." above it */(function(){function w(){try{var pj=document.querySelector('section#experts p.lead.lead-b .lb-r .pj'),d=document.querySelector('section#experts p.lead.lead-b .lb-r strong > span');if(!pj||!d)return;if(innerWidth<761){pj.style.removeProperty('width');return}pj.style.removeProperty('width');var r=document.createRange();r.selectNodeContents(d);var x=r.getBoundingClientRect().right-pj.getBoundingClientRect().left;if(x>200)pj.style.setProperty('width',Math.round(x)+'px','important')}catch(e){}}document.addEventListener('DOMContentLoaded',function(){w();setTimeout(w,400);setTimeout(w,1400)});addEventListener('load',w);addEventListener('resize',w);if(document.fonts&&document.fonts.ready)document.fonts.ready.then(w)})();</script>
 <script>/* signature counter: reads signatures.json ({"count":N,"min_to_show":M}); hidden until count reaches min_to_show */(function(){var el=document.getElementById('pt-count');if(!el||!window.fetch)return;fetch('signatures.json',{cache:'no-cache'}).then(function(r){return r.ok?r.json():null}).then(function(d){if(!d)return;var n=parseInt(d.count,10),m=parseInt(d.min_to_show,10);if(isNaN(n)||n<1||n<(isNaN(m)?1:m))return;el.innerHTML='<strong>'+n.toLocaleString('en-AU')+'</strong> '+(n===1?'person has':'people have')+' signed';el.hidden=false}).catch(function(){})})();</script>
