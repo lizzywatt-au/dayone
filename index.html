@@ -2214,7 +2214,7 @@ html body #statement .cmp-note{background:#161616!important}
 /* desktop: dad photo top-left, "More than 1 in 6" on one line top-right */
 .lb-h{display:none}
 @media (min-width:861px){
-html body section#experts p.lead.lead-b .lb-img{grid-row:auto!important;grid-column:auto!important;height:auto!important;aspect-ratio:1500/844!important;object-fit:cover!important;object-position:50% 50%!important}
+html body section#experts p.lead.lead-b .lb-img{grid-row:auto!important;grid-column:auto!important;height:auto!important;aspect-ratio:auto!important;object-fit:cover!important;object-position:22% 50%!important}
 html body section#experts p.lead.lead-b{padding-left:calc(60% + 20px)!important;min-height:clamp(620px,48vw,800px)!important}
 html body .stat6-band{display:none!important}
 html body section#experts p.lead.lead-b .lb-h{display:block!important;grid-column:1;grid-row:1;align-self:end;padding-top:clamp(28px,3.2vw,48px)}
@@ -2229,16 +2229,17 @@ html body section#experts p.lead.lead-b .lb-r{grid-row:3!important}
 html body section#problem .gl2-row.ca-row{border-top:0!important}
 /* Only Australia statement: all plum */
 html body section#problem p.gl2-aus,html body section#problem p.gl2-aus *{color:#3d2438!important}
+@media (min-width:861px) and (max-width:1250px){html body section#experts p.lead.lead-b .lb-img{object-position:62% 50%!important}}
 </style>
 <script>/* "What's the difference..." box is exactly as wide as "baby is due." above it */(function(){function w(){try{var pj=document.querySelector('section#experts p.lead.lead-b .lb-r .pj'),d=document.querySelector('section#experts p.lead.lead-b .lb-r strong > span');if(!pj||!d)return;if(innerWidth<761){pj.style.removeProperty('width');return}pj.style.removeProperty('width');var r=document.createRange();r.selectNodeContents(d);var x=r.getBoundingClientRect().right-pj.getBoundingClientRect().left;if(x>200)pj.style.setProperty('width',Math.round(x)+'px','important')}catch(e){}}document.addEventListener('DOMContentLoaded',function(){w();setTimeout(w,400);setTimeout(w,1400)});addEventListener('load',w);addEventListener('resize',w);if(document.fonts&&document.fonts.ready)document.fonts.ready.then(w)})();</script>
 <script>/* signature counter: reads signatures.json ({"count":N,"min_to_show":M}); hidden until count reaches min_to_show */(function(){var el=document.getElementById('pt-count');if(!el||!window.fetch)return;fetch('signatures.json',{cache:'no-cache'}).then(function(r){return r.ok?r.json():null}).then(function(d){if(!d)return;var n=parseInt(d.count,10),m=parseInt(d.min_to_show,10);if(isNaN(n)||n<1||n<(isNaN(m)?1:m))return;el.innerHTML='<strong>'+n.toLocaleString('en-AU')+'</strong> '+(n===1?'person has':'people have')+' signed';el.hidden=false}).catch(function(){})})();</script>
 <script>(function(){var b=document.getElementById('ca-toggle'),c=document.getElementById('ca-body');if(!b||!c)return;b.addEventListener('click',function(){var o=b.getAttribute('aria-expanded')==='true';b.setAttribute('aria-expanded',String(!o));if(o){c.setAttribute('hidden','')}else{c.removeAttribute('hidden')}b.closest('.ca-row').classList.toggle('is-open',!o);var l=b.querySelector('.acc-l');if(l)l.textContent=o?'See their laws':'Hide their laws'})})();</script>
 <script>/* dad-and-baby photo: top-left, with a big rounded corner sweeping from the top (about 60% across) down and out to the left edge */
 (function(){var Q='section#experts p.lead.lead-b';
-function bz(u){var v=1-u,P=[[1,0],[1,.55],[.55,.745],[0,.745]];return[v*v*v*P[0][0]+3*v*v*u*P[1][0]+3*v*u*u*P[2][0]+u*u*u*P[3][0],v*v*v*P[0][1]+3*v*v*u*P[1][1]+3*v*u*u*P[2][1]+u*u*u*P[3][1]]}
+function bz(u){var v=1-u,P=[[.94,0],[.88,.35],[.74,.8],[.46,1]];return[v*v*v*P[0][0]+3*v*v*u*P[1][0]+3*v*u*u*P[2][0]+u*u*u*P[3][0],v*v*v*P[0][1]+3*v*v*u*P[1][1]+3*v*u*u*P[2][1]+u*u*u*P[3][1]]}
 function run(){var p=document.querySelector(Q),i=p&&p.querySelector('.lb-img');if(!i)return;var S=i.style;S.removeProperty('clip-path');S.removeProperty('width');if(innerWidth<861)return;
-var poly='100% 0';for(var k=0;k<=40;k++){var q=bz(k/40);poly+=','+(q[0]*100).toFixed(2)+'% '+(q[1]*100).toFixed(2)+'%'}poly+=',0 0';
-S.setProperty('width','60%','important');S.setProperty('clip-path','polygon('+poly+')','important')}
+var poly='100% 0';for(var k=0;k<=40;k++){var q=bz(k/40);poly+=','+(q[0]*100).toFixed(2)+'% '+(q[1]*100).toFixed(2)+'%'}poly+=',0 100%,0 0';
+S.setProperty('width','62%','important');S.setProperty('height','100%','important');S.setProperty('clip-path','polygon('+poly+')','important')}
 function go(){try{run()}catch(e){}}
 window.addEventListener('load',go);window.addEventListener('resize',go);document.addEventListener('DOMContentLoaded',go);setTimeout(go,500);setTimeout(go,1400);})();</script>
 <script>(function(){var b=document.getElementById("nes-toggle"),n=document.getElementById("nes-note");if(!b||!n)return;var bar=b.closest(".cmp-12")||b;bar.addEventListener("click",function(){var o=b.getAttribute("aria-expanded")==="true";b.setAttribute("aria-expanded",o?"false":"true");n.hidden=o;});})();</script>
