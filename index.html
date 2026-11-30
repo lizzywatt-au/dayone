@@ -2503,6 +2503,41 @@ html body section#problem>.wrap{padding-bottom:0!important}
 html body section#problem p.gl2-aus{background:#fff!important;clip-path:polygon(0% 0.0px,10% 8.7px,20% 16.6px,30% 23.5px,40% 29.4px,50% 34.5px,60% 38.6px,70% 41.9px,80% 44.2px,90% 45.5px,100% 46.0px,100% 100%,0 100%)!important;width:100vw!important;max-width:none!important;margin:-6px 0 0 calc(50% - 50vw)!important;padding:78px 18px 34px!important;box-sizing:border-box!important}
 html body section#problem p.gl2-aus,html body section#problem p.gl2-aus>span,html body section#problem p.gl2-aus mark,html body section#problem p.gl2-aus .hu-au,html body section#problem p.gl2-aus i,html body section#problem p.gl2-aus .gl-ul{color:#3d2438!important}
 }
+@media (min-width:861px){
+html body #problem .acc-cards{position:relative!important;z-index:6!important}
+html body #problem .acc-card.c1 .acc-txt{padding-top:24px!important;padding-bottom:24px!important}
+html body #problem .acc-card.c1 .acc-t{font-size:20px!important}
+html body #problem .acc-card.c1 .acc-i{padding-top:0!important;padding-bottom:0!important}
+html body #problem .acc-card.c1 .acc-l{font-size:20px!important}
+html body #problem .acc-card.c1 .acc-i svg{width:22px!important;height:22px!important}
+html body #problem p.gl2-aus{z-index:1!important}
+}
+@media (min-width:861px){
+html body section#problem .acc-card.c1 .acc-t,html body section#problem .acc-card.c1 .acc-txt .acc-t{font-size:20px!important;line-height:1.25!important}
+html body section#problem .acc-card.c1 .acc-i .acc-l,html body section#problem .acc-card.c1 .acc-l{font-size:20px!important}
+html body section#problem .gl2-row.ca-row .acc-cards{transform:translateY(34px)!important}
+html body section#problem .gl2-row.ca-row{margin-bottom:46px!important}
+}
+@media (min-width:861px){
+html body section#problem #cmp-toggle .acc-t,html body section#problem #ca-toggle .acc-t{font-size:20px!important;line-height:1.25!important}
+html body section#problem #cmp-toggle .acc-l,html body section#problem #ca-toggle .acc-l{font-size:20px!important}
+html body section#problem #cmp-toggle .acc-i svg,html body section#problem #ca-toggle .acc-i svg{width:22px!important;height:22px!important}
+html body section#problem .gl2-row:not(.ca-row)+.acc-cards{transform:translateY(30px)!important}
+html body section#problem .gl2-row.ca-row .acc-cards{transform:translateY(12px)!important}
+html body section#problem .gl2-row.ca-row{margin-bottom:24px!important}
+}
+@media (min-width:861px){
+html body section#problem .acc-card.c1#cmp-toggle .acc-t{font-size:20px!important}
+html body #problem .acc-card.c1#cmp-toggle .acc-l{font-size:20px!important}
+html body section#problem .gl2-row.ca-row .acc-card.ca-toggle#ca-toggle .acc-t{font-size:19px!important}
+html body section#problem .gl2-row.ca-row .acc-card.ca-toggle#ca-toggle .acc-l{font-size:20px!important}
+html body section#problem .gl2-row.ca-row .acc-cards{margin-left:300px!important;width:auto!important;max-width:none!important}
+}
+@media (min-width:861px){
+html body section#problem .acc-card.c1#cmp-toggle .acc-t,html body section#problem .gl2-row.ca-row .acc-card.ca-toggle#ca-toggle .acc-t{font-size:clamp(13px,1.2vw,18px)!important}
+html body #problem .acc-card.c1#cmp-toggle .acc-l,html body section#problem .gl2-row.ca-row .acc-card.ca-toggle#ca-toggle .acc-l{font-size:clamp(13px,1.2vw,18px)!important}
+html body section#problem .gl2-row.ca-row .acc-cards{margin-left:clamp(120px,22vw,340px)!important}
+}
 </style>
 <script>/* "What's the difference..." box is exactly as wide as "baby is due." above it */(function(){function w(){try{var pj=document.querySelector('section#experts p.lead.lead-b .lb-r .pj'),d=document.querySelector('section#experts p.lead.lead-b .lb-r strong > span');if(!pj||!d)return;if(innerWidth<761){pj.style.removeProperty('width');return}pj.style.removeProperty('width');var r=document.createRange();r.selectNodeContents(d);var x=r.getBoundingClientRect().right-pj.getBoundingClientRect().left;if(x>200)pj.style.setProperty('width',Math.round(x)+'px','important')}catch(e){}}document.addEventListener('DOMContentLoaded',function(){w();setTimeout(w,400);setTimeout(w,1400)});addEventListener('load',w);addEventListener('resize',w);if(document.fonts&&document.fonts.ready)document.fonts.ready.then(w)})();</script>
 <script>/* signature counter: reads signatures.json ({"count":N,"min_to_show":M}); hidden until count reaches min_to_show */(function(){var el=document.getElementById('pt-count');if(!el||!window.fetch)return;fetch('signatures.json',{cache:'no-cache'}).then(function(r){return r.ok?r.json():null}).then(function(d){if(!d)return;var n=parseInt(d.count,10),m=parseInt(d.min_to_show,10);if(isNaN(n)||n<1||n<(isNaN(m)?1:m))return;el.innerHTML='<strong>'+n.toLocaleString('en-AU')+'</strong> '+(n===1?'person has':'people have')+' signed';el.hidden=false}).catch(function(){})})();</script>
