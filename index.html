@@ -1574,8 +1574,8 @@ h3.imp-h:not([style]){font-family:"Inter","Helvetica Neue",Arial,sans-serif!impo
 
 <section class="band band-terra" id="support" aria-labelledby="support-h">
  <div class="wrap">
-  <h2 class="t" id="support-h">Support the call to:</h2>
-  <div class="asks"><h3>What we&rsquo;re asking for</h3><ol><li><strong>Drop, or gradually shorten, the 12-month test for pregnant women.</strong><span class="ask-s">Phase it in, starting at 40 weeks.</span></li><li><strong>Extend day one parental leave to dads and partners.</strong><span class="ask-s">Then extend the shorter wait to them.</span></li><li><strong>Support small business to adapt.</strong><span class="ask-s">With transition periods.</span></li></ol></div>
+  <h2 class="t" id="support-h">Support the call</h2>
+  <div class="asks ask-acc"><details class="ask-d"><summary><span class="ask-n">1</span><span class="ask-t">Drop, or gradually shorten, the 12-month test for pregnant women.</span><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M8 3v10M3 8h10" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg></summary><p class="ask-b">Phase it in, starting at 40 weeks.</p></details><details class="ask-d"><summary><span class="ask-n">2</span><span class="ask-t">Extend day one parental leave to dads and partners.</span><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M8 3v10M3 8h10" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg></summary><p class="ask-b">Then extend the shorter wait to them.</p></details><details class="ask-d"><summary><span class="ask-n">3</span><span class="ask-t">Support small business to adapt.</span><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M8 3v10M3 8h10" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg></summary><p class="ask-b">With transition periods.</p></details></div>
   <style>
 #support .pt{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(14px,2vw,24px);align-items:stretch;margin-top:clamp(8px,1.6vw,20px)}
 #support .pt-count{display:inline-block;background:#253e38;color:#f5e9d7;font-weight:800;font-size:14px;letter-spacing:.01em;padding:9px 14px;border-radius:8px;margin:0 0 14px}
@@ -2373,6 +2373,16 @@ html body .pj-bar.pj-bar4 .pj{flex:1 1 0!important;display:flex!important}
 @media (min-width:861px){html body .pj-bar.pj-bar4 .pj-btn{padding-right:clamp(18px,3vw,48px)!important}}
 @media (min-width:861px){html body .pj-bar.pj-bar4 .pj-btn{padding-left:clamp(24px,3vw,48px)!important}}
 html body section#experts div#economy.biz:not(.eco-open){display:none!important}
+html body #support .ask-acc{display:flex!important;flex-direction:column;gap:12px;margin:clamp(16px,2vw,28px) 0 clamp(24px,3vw,40px)!important;padding:0!important;border:0!important}
+html body #support .ask-d{background:#3d2438;border-radius:clamp(26px,2.6vw,36px);overflow:hidden}
+html body #support .ask-d summary{list-style:none;display:flex;align-items:center;gap:16px;cursor:pointer;padding:clamp(16px,1.8vw,24px) clamp(22px,2.4vw,34px);color:#f5e9d7;font-weight:800;font-size:clamp(17px,1.7vw,24px);letter-spacing:-.015em;line-height:1.2}
+html body #support .ask-d summary::-webkit-details-marker{display:none}
+html body #support .ask-d summary:focus-visible{outline:3px solid #e9824a;outline-offset:-3px}
+html body #support .ask-n{color:#e58b72;font-weight:900;font-size:1.25em;flex:none}
+html body #support .ask-t{flex:1}
+html body #support .ask-d summary svg{width:18px;height:18px;flex:none;transition:transform .2s}
+html body #support .ask-d[open] summary svg{transform:rotate(45deg)}
+html body #support .ask-b{margin:0;padding:0 clamp(22px,2.4vw,34px) clamp(18px,2vw,26px) calc(clamp(22px,2.4vw,34px) + 2.2em);color:#f5e9d7;font-size:clamp(16px,1.4vw,19px);line-height:1.4;font-weight:500}
 </style>
 <script>/* "What's the difference..." box is exactly as wide as "baby is due." above it */(function(){function w(){try{var pj=document.querySelector('section#experts p.lead.lead-b .lb-r .pj'),d=document.querySelector('section#experts p.lead.lead-b .lb-r strong > span');if(!pj||!d)return;if(innerWidth<761){pj.style.removeProperty('width');return}pj.style.removeProperty('width');var r=document.createRange();r.selectNodeContents(d);var x=r.getBoundingClientRect().right-pj.getBoundingClientRect().left;if(x>200)pj.style.setProperty('width',Math.round(x)+'px','important')}catch(e){}}document.addEventListener('DOMContentLoaded',function(){w();setTimeout(w,400);setTimeout(w,1400)});addEventListener('load',w);addEventListener('resize',w);if(document.fonts&&document.fonts.ready)document.fonts.ready.then(w)})();</script>
 <script>/* signature counter: reads signatures.json ({"count":N,"min_to_show":M}); hidden until count reaches min_to_show */(function(){var el=document.getElementById('pt-count');if(!el||!window.fetch)return;fetch('signatures.json',{cache:'no-cache'}).then(function(r){return r.ok?r.json():null}).then(function(d){if(!d)return;var n=parseInt(d.count,10),m=parseInt(d.min_to_show,10);if(isNaN(n)||n<1||n<(isNaN(m)?1:m))return;el.innerHTML='<strong>'+n.toLocaleString('en-AU')+'</strong> '+(n===1?'person has':'people have')+' signed';el.hidden=false}).catch(function(){})})();</script>
