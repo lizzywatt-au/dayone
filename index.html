@@ -1049,7 +1049,7 @@ html body section#experts div#economy.biz p.bz2-k{color:#253e38!important;font-s
  <div class="wrap gl">
   <h2 id="worst-h" class="gl-h">Is it the worst in the world?!?</h2>
   <div class="gl2-row">
-   <p class="gl2-lead">47 of 51 countries with national laws guarantee <strong>day one maternity leave</strong> &ndash; time off to give birth, recover and care for a newborn, no matter how long she&rsquo;s been in the job.</p>
+   <p class="gl2-lead">47 of 51 countries with national laws guarantee <strong>day one maternity leave</strong> &ndash; time off to give birth, recover and care for a newborn<span class="ph-hide">, no matter how long she&rsquo;s been in the job</span>.</p>
    <div class="gl2-stats" role="list">
     <div class="gl2-stat" role="listitem"><b>92%</b><i class="gl2-bar" aria-hidden="true"><u style="width:92%"></u></i></div>
    </div>
@@ -2480,6 +2480,29 @@ html body #problem .acc-card.c1 .acc-i .acc-l{color:#fff!important}
 html body .pj-bar .pj-cta{background:#f5e9d7!important;color:#000!important}
 }
 @media (max-width:860px){html body section#problem p.gl2-aus .hu-au{color:#fff!important}}
+@media (max-width:860px){
+html body section#statement{padding:0!important;background:#000!important}
+html body section#statement .hero-cmp{padding:0!important;margin:0!important;max-width:none!important}
+html body section#statement .cmp{margin:0!important;width:100%!important;gap:0!important}
+html body section#statement .cmp-row{width:100%!important}
+html body section#statement .cmp-bar{padding-left:18px!important;padding-right:14px!important}
+html body section#statement .cmp-bar.cmp-12{padding-right:18px!important}
+}
+@media (max-width:860px){html body section#statement.band.band-terra,html body section#statement.band{padding-top:0!important;padding-bottom:0!important;padding-left:0!important;padding-right:0!important;background:#000!important}}
+@media (max-width:860px){
+html body #problem .ph-hide{display:none!important}
+html body #problem .gl2-row:not(.ca-row){display:flex!important;flex-direction:column!important;gap:6px!important}
+html body #problem .gl2-row:not(.ca-row)>.gl2-stats{order:-1!important;margin:0!important}
+html body #problem .gl2-row:not(.ca-row)>.gl2-lead{order:1!important;margin:0!important}
+html body #problem .gl2-row:not(.ca-row) .gl2-stat b{font-size:clamp(84px,26vw,110px)!important;line-height:.95!important}
+}
+@media (max-width:860px){html body #problem .gl2-row.ca-row{margin-bottom:0!important;padding-bottom:0!important}html body section#problem p.gl2-aus{padding-top:22px!important}}
+@media (max-width:860px){
+html body section#problem{padding-bottom:0!important}
+html body section#problem>.wrap{padding-bottom:0!important}
+html body section#problem p.gl2-aus{background:#fff!important;clip-path:polygon(0% 0.0px,10% 8.7px,20% 16.6px,30% 23.5px,40% 29.4px,50% 34.5px,60% 38.6px,70% 41.9px,80% 44.2px,90% 45.5px,100% 46.0px,100% 100%,0 100%)!important;width:100vw!important;max-width:none!important;margin:-6px 0 0 calc(50% - 50vw)!important;padding:78px 18px 34px!important;box-sizing:border-box!important}
+html body section#problem p.gl2-aus,html body section#problem p.gl2-aus>span,html body section#problem p.gl2-aus mark,html body section#problem p.gl2-aus .hu-au,html body section#problem p.gl2-aus i,html body section#problem p.gl2-aus .gl-ul{color:#3d2438!important}
+}
 </style>
 <script>/* "What's the difference..." box is exactly as wide as "baby is due." above it */(function(){function w(){try{var pj=document.querySelector('section#experts p.lead.lead-b .lb-r .pj'),d=document.querySelector('section#experts p.lead.lead-b .lb-r strong > span');if(!pj||!d)return;if(innerWidth<761){pj.style.removeProperty('width');return}pj.style.removeProperty('width');var r=document.createRange();r.selectNodeContents(d);var x=r.getBoundingClientRect().right-pj.getBoundingClientRect().left;if(x>200)pj.style.setProperty('width',Math.round(x)+'px','important')}catch(e){}}document.addEventListener('DOMContentLoaded',function(){w();setTimeout(w,400);setTimeout(w,1400)});addEventListener('load',w);addEventListener('resize',w);if(document.fonts&&document.fonts.ready)document.fonts.ready.then(w)})();</script>
 <script>/* signature counter: reads signatures.json ({"count":N,"min_to_show":M}); hidden until count reaches min_to_show */(function(){var el=document.getElementById('pt-count');if(!el||!window.fetch)return;fetch('signatures.json',{cache:'no-cache'}).then(function(r){return r.ok?r.json():null}).then(function(d){if(!d)return;var n=parseInt(d.count,10),m=parseInt(d.min_to_show,10);if(isNaN(n)||n<1||n<(isNaN(m)?1:m))return;el.innerHTML='<strong>'+n.toLocaleString('en-AU')+'</strong> '+(n===1?'person has':'people have')+' signed';el.hidden=false}).catch(function(){})})();</script>
