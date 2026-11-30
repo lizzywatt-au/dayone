@@ -2121,6 +2121,13 @@ html body section#problem .acc-card.c1 .acc-l,html body section#problem .acc-car
 html body section#problem .acc-card.c1 .acc-i{padding-left:22px!important;padding-right:22px!important;gap:10px!important}
 html body section#problem .acc-card.c1 .acc-i svg{flex:0 0 auto!important;min-width:20px}
 html body section#problem .acc-card.ca-toggle .acc-l{font-size:clamp(16px,1.5vw,20px)!important;line-height:1.2!important;max-width:none!important;white-space:nowrap!important}}
+/* Canada/US pill: text stays on one line */
+@media (min-width:861px){html body section#problem .gl2-row.ca-row .acc-cards{container-type:inline-size}
+html body section#problem .gl2-row.ca-row .ca-toggle .acc-t{white-space:nowrap!important;font-size:clamp(12px,2.5cqw,19px)!important}}
+/* "Only Australia" lines: always exactly two lines, never a hanging word */
+@media (min-width:861px){html body section#problem .wrap.gl{container-type:inline-size}
+html body section#problem p.gl2-aus{font-size:min(clamp(22px,2.2vw,38px),calc((100cqw - 130px)/34.5))!important}
+html body section#problem p.gl2-aus>span:first-of-type{white-space:nowrap!important}}
 </style>
 <script>/* "What's the difference..." box is exactly as wide as "baby is due." above it */(function(){function w(){try{var pj=document.querySelector('section#experts p.lead.lead-b .lb-r .pj'),d=document.querySelector('section#experts p.lead.lead-b .lb-r strong > span');if(!pj||!d)return;if(innerWidth<761){pj.style.removeProperty('width');return}pj.style.removeProperty('width');var r=document.createRange();r.selectNodeContents(d);var x=r.getBoundingClientRect().right-pj.getBoundingClientRect().left;if(x>200)pj.style.setProperty('width',Math.round(x)+'px','important')}catch(e){}}document.addEventListener('DOMContentLoaded',function(){w();setTimeout(w,400);setTimeout(w,1400)});addEventListener('load',w);addEventListener('resize',w);if(document.fonts&&document.fonts.ready)document.fonts.ready.then(w)})();</script>
 <script>/* signature counter: reads signatures.json ({"count":N,"min_to_show":M}); hidden until count reaches min_to_show */(function(){var el=document.getElementById('pt-count');if(!el||!window.fetch)return;fetch('signatures.json',{cache:'no-cache'}).then(function(r){return r.ok?r.json():null}).then(function(d){if(!d)return;var n=parseInt(d.count,10),m=parseInt(d.min_to_show,10);if(isNaN(n)||n<1||n<(isNaN(m)?1:m))return;el.innerHTML='<strong>'+n.toLocaleString('en-AU')+'</strong> '+(n===1?'person has':'people have')+' signed';el.hidden=false}).catch(function(){})})();</script>
