@@ -2229,7 +2229,7 @@ html body section#experts p.lead.lead-b .lb-r{grid-row:3!important}
 html body section#problem .gl2-row.ca-row{border-top:0!important}
 /* Only Australia statement: all plum */
 html body section#problem p.gl2-aus,html body section#problem p.gl2-aus *{color:#3d2438!important}
-@media (min-width:861px) and (max-width:1250px){html body section#experts p.lead.lead-b .lb-img{object-position:62% 50%!important}}
+@media (min-width:861px) and (max-width:1250px){html body section#experts p.lead.lead-b .lb-img{object-position:50% 50%!important}}
 html body section#experts p.lead.lead-b .lb-src{display:block;grid-column:1;grid-row:4;margin-top:clamp(16px,2vw,28px);padding-bottom:clamp(16px,1.8vw,26px);font-size:13px;line-height:1.4;color:#3d2438}
 html body section#experts p.lead.lead-b .lb-src a{color:#3d2438;text-decoration:underline;text-underline-offset:2px}
 @media (max-width:860px){html body section#experts p.lead.lead-b .lb-src{display:block;font-size:12px;margin-top:14px;padding:0 0 4px}}
@@ -2260,10 +2260,10 @@ html body section#experts p.lead.lead-b .lb-a,html body section#experts p.lead.l
 }
 @media (min-width:861px){
 html body section#experts p.lead.lead-b{display:flow-root!important;padding-left:0!important;padding-right:clamp(24px,3vw,48px)!important}
-html body section#experts p.lead.lead-b .lb-img{position:static!important;float:left!important;object-fit:cover!important;object-position:38% 50%!important;aspect-ratio:auto!important;margin-top:0!important;margin-bottom:0!important}
+html body section#experts p.lead.lead-b .lb-img{position:static!important;float:left!important;object-fit:cover!important;object-position:50% 50%!important;aspect-ratio:auto!important;margin-top:0!important;margin-bottom:0!important}
 html body section#experts p.lead.lead-b .lb-h,html body section#experts p.lead.lead-b .lb-a,html body section#experts p.lead.lead-b .lb-r{grid-column:auto!important;grid-row:auto!important;align-self:auto!important;justify-self:auto!important;margin-left:0!important}
 html body section#experts p.lead.lead-b .lb-r{container-type:normal!important;width:auto!important;display:block!important}
-html body section#experts p.lead.lead-b .lb-r>strong{font-size:clamp(26px,4.5vw,88px)!important}
+html body section#experts p.lead.lead-b .lb-r>strong{font-size:clamp(26px,4.2vw,82px)!important}
 html body section#experts p.lead.lead-b .lb-a .lb-c,html body section#experts p.lead.lead-b .lb-a .lb-d,html body section#experts p.lead.lead-b .lb-h2{text-wrap:wrap!important}
 }
 @media (min-width:861px){html body section#experts p.lead.lead-b .lb-a{display:block!important;padding:clamp(14px,1.6vw,24px) 0 0!important;margin:0!important}html body section#experts p.lead.lead-b .lb-a .lb-c,html body section#experts p.lead.lead-b .lb-a .lb-d{margin:0 0 clamp(10px,1.2vw,18px)!important}}
@@ -2323,7 +2323,7 @@ function bz(u){var v=1-u,P=[[.97,0],[.83,.16],[.70,.55],[.42,1]];return[v*v*v*P[
 function run(){var p=document.querySelector(Q),i=p&&p.querySelector('.lb-img');if(!i)return;var S=i.style;
 if(innerWidth<861){['clip-path','shape-outside','shape-margin','width','height','margin-left'].forEach(function(k){S.removeProperty(k)});if(p.lastElementChild!==i)p.appendChild(i);return}
 if(p.firstElementChild!==i)p.insertBefore(i,p.firstChild);
-var pr=p.getBoundingClientRect(),W=Math.round(innerWidth*.57),poly='100% 0';for(var k=0;k<=40;k++){var q=bz(k/40);poly+=','+(q[0]*100).toFixed(2)+'% '+(q[1]*100).toFixed(2)+'%'}poly+=',0 100%,0 0';
+var pr=p.getBoundingClientRect(),W=Math.round(innerWidth*.62),poly='100% 0';for(var k=0;k<=40;k++){var q=bz(k/40);poly+=','+(q[0]*100).toFixed(2)+'% '+(q[1]*100).toFixed(2)+'%'}poly+=',0 100%,0 0';
 S.setProperty('width',W+'px','important');S.setProperty('margin-left',(-pr.left)+'px','important');S.setProperty('height',Math.round(p.offsetHeight)+'px','important');
 S.setProperty('clip-path','polygon('+poly+')','important');S.setProperty('shape-outside','polygon('+poly+')','important');S.setProperty('shape-margin',Math.max(30,Math.min(80,innerWidth*.04))+'px','important');
 S.setProperty('height',Math.round(p.offsetHeight)+'px','important')}
