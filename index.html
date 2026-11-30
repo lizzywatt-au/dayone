@@ -1036,8 +1036,9 @@ html body section#experts div#economy.biz p.bz2-k{color:#253e38!important;font-s
     <div class="cmp-gap"><span>Mind the gap</span></div>
    </div>
    <div class="cmp-row">
-    <div class="cmp-bar cmp-12"><span class="mk"><strong>Australia&rsquo;s waiting period for parental leave is 12 months</strong></span></div>
+    <div class="cmp-bar cmp-12"><span class="mk"><strong>Australia&rsquo;s waiting period for parental leave is 12 months</strong></span><button type="button" class="cmp-plus" id="nes-toggle" aria-expanded="false" aria-controls="nes-note" aria-label="Why 12 months? Show the explanation"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M8 3v10M3 8h10" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg></button></div>
    </div>
+   <div class="cmp-note" id="nes-note" hidden><p>Under the National Employment Standards (NES) in the Fair Work Act, an employee must have worked for the same employer for 12 months before they can take unpaid parental leave and be guaranteed their job back. Around 85% of employers follow the NES.</p></div>
   </div>
  </div>
 </section>
@@ -2189,6 +2190,21 @@ html body #statement .hero-cmp{padding-top:0!important;padding-bottom:0!importan
 html body #statement .cmp{margin:0!important;gap:0!important;display:block!important}
 html body #statement .cmp .cmp-row{margin-top:0!important;margin-bottom:0!important}
 }
+/* 9-month text black */
+html body #statement .cmp .cmp-9,html body #statement .cmp .cmp-9 strong{color:#000!important}
+/* "+" on the 12-month bar: NES explainer */
+html body #statement .cmp .cmp-12{position:relative}
+html body #statement .cmp-plus{position:absolute;inset:0;width:100%;background:none;border:0;color:#f5e9d7;cursor:pointer;display:flex;align-items:center;justify-content:flex-end;padding:0 clamp(18px,4vw,32px);font:inherit}
+html body #statement .cmp-plus svg{width:clamp(18px,2vw,26px);height:clamp(18px,2vw,26px);transition:transform .2s}
+html body #statement .cmp-plus[aria-expanded="true"] svg{transform:rotate(45deg)}
+html body #statement .cmp-plus:focus-visible{outline:3px solid #e9824a;outline-offset:-6px}
+html body #statement .cmp-note{background:#1b2d28;color:#f5e9d7;padding:clamp(18px,2.2vw,30px) clamp(18px,4vw,32px)}
+html body #statement .cmp-note[hidden]{display:none}
+html body #statement .cmp-note p{margin:0;font-size:clamp(16px,1.6vw,21px);line-height:1.45;font-weight:500;max-width:62em;text-wrap:balance}
+@media (min-width:700px){
+html body #statement .cmp{display:block!important}
+html body #statement .cmp-note{width:100vw;margin-left:calc(50% - 50vw);padding-left:calc((100vw - 100cqw)/2 + 3.2cqw + 28px);padding-right:calc((100vw - 100cqw)/2 + 3.2cqw)}
+}
 </style>
 <script>/* "What's the difference..." box is exactly as wide as "baby is due." above it */(function(){function w(){try{var pj=document.querySelector('section#experts p.lead.lead-b .lb-r .pj'),d=document.querySelector('section#experts p.lead.lead-b .lb-r strong > span');if(!pj||!d)return;if(innerWidth<761){pj.style.removeProperty('width');return}pj.style.removeProperty('width');var r=document.createRange();r.selectNodeContents(d);var x=r.getBoundingClientRect().right-pj.getBoundingClientRect().left;if(x>200)pj.style.setProperty('width',Math.round(x)+'px','important')}catch(e){}}document.addEventListener('DOMContentLoaded',function(){w();setTimeout(w,400);setTimeout(w,1400)});addEventListener('load',w);addEventListener('resize',w);if(document.fonts&&document.fonts.ready)document.fonts.ready.then(w)})();</script>
 <script>/* signature counter: reads signatures.json ({"count":N,"min_to_show":M}); hidden until count reaches min_to_show */(function(){var el=document.getElementById('pt-count');if(!el||!window.fetch)return;fetch('signatures.json',{cache:'no-cache'}).then(function(r){return r.ok?r.json():null}).then(function(d){if(!d)return;var n=parseInt(d.count,10),m=parseInt(d.min_to_show,10);if(isNaN(n)||n<1||n<(isNaN(m)?1:m))return;el.innerHTML='<strong>'+n.toLocaleString('en-AU')+'</strong> '+(n===1?'person has':'people have')+' signed';el.hidden=false}).catch(function(){})})();</script>
@@ -2209,4 +2225,5 @@ var ir=i.getBoundingClientRect(),rr=r.getBoundingClientRect(),gap=Math.max(24,W*
 [l1,l2].forEach(function(e){var er=e.getBoundingClientRect(),y=er.bottom-ir.top,x=cx(Math.min(y,H));var pad=ir.left+x+gap-rr.left;if(pad>0)e.style.setProperty('padding-left',pad+'px','important')})}
 function go(){try{run()}catch(e){}}
 window.addEventListener('load',go);window.addEventListener('resize',go);document.addEventListener('DOMContentLoaded',go);setTimeout(go,500);setTimeout(go,1400);setTimeout(go,2600);})();</script>
+<script>(function(){var b=document.getElementById("nes-toggle"),n=document.getElementById("nes-note");if(!b||!n)return;b.addEventListener("click",function(){var o=b.getAttribute("aria-expanded")==="true";b.setAttribute("aria-expanded",o?"false":"true");n.hidden=o;});})();</script>
 </body></html>
