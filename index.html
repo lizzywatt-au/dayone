@@ -2561,15 +2561,6 @@ html body #problem .acc-cards{position:relative!important;z-index:6!important}
 html body section#problem p.gl2-aus{margin-top:-50px!important;padding-top:128px!important}
 }
 @media (max-width:860px){html body section#problem p.gl2-aus{padding-top:96px!important}}
-@media (min-width:861px){html body section#statement .cmp-gap{justify-content:flex-end!important;padding-right:max(32px,calc((100vw - 1036px) / 2))!important;box-sizing:border-box!important}}
-@media (min-width:861px){html body #statement .cmp .cmp-row .cmp-gap{justify-content:flex-end!important;padding-right:max(32px,calc((100vw - 1036px) / 2))!important;padding-left:0!important;box-sizing:border-box!important;text-align:right!important}}
-@media (max-width:860px){
-html body #problem .gl2-row:not(.ca-row)+.acc-cards{margin-bottom:0!important}
-html body #problem .gl2-row:not(.ca-row)+.acc-cards .acc-card.c1{border-bottom-left-radius:0!important;border-bottom-right-radius:0!important;border-bottom:0!important}
-html body #problem .gl2-row.ca-row{margin-top:0!important;padding-top:0!important;gap:0!important}
-html body #problem .gl2-row.ca-row .acc-cards{margin:0!important}
-html body #problem .gl2-row.ca-row .acc-card.c1{border-top-left-radius:0!important;border-top-right-radius:0!important;border-top:1px solid rgba(245,233,215,.35)!important}
-}
 </style>
 <script>/* "What's the difference..." box is exactly as wide as "baby is due." above it */(function(){function w(){try{var pj=document.querySelector('section#experts p.lead.lead-b .lb-r .pj'),d=document.querySelector('section#experts p.lead.lead-b .lb-r strong > span');if(!pj||!d)return;if(innerWidth<761){pj.style.removeProperty('width');return}pj.style.removeProperty('width');var r=document.createRange();r.selectNodeContents(d);var x=r.getBoundingClientRect().right-pj.getBoundingClientRect().left;if(x>200)pj.style.setProperty('width',Math.round(x)+'px','important')}catch(e){}}document.addEventListener('DOMContentLoaded',function(){w();setTimeout(w,400);setTimeout(w,1400)});addEventListener('load',w);addEventListener('resize',w);if(document.fonts&&document.fonts.ready)document.fonts.ready.then(w)})();</script>
 <script>/* signature counter: reads signatures.json ({"count":N,"min_to_show":M}); hidden until count reaches min_to_show */(function(){var el=document.getElementById('pt-count');if(!el||!window.fetch)return;fetch('signatures.json',{cache:'no-cache'}).then(function(r){return r.ok?r.json():null}).then(function(d){if(!d)return;var n=parseInt(d.count,10),m=parseInt(d.min_to_show,10);if(isNaN(n)||n<1||n<(isNaN(m)?1:m))return;el.innerHTML='<strong>'+n.toLocaleString('en-AU')+'</strong> '+(n===1?'person has':'people have')+' signed';el.hidden=false}).catch(function(){})})();</script>
