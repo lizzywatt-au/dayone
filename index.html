@@ -2396,6 +2396,15 @@ html body #support .pt-sign{margin:clamp(22px,2.8vw,36px) 0 clamp(12px,1.4vw,18p
 html body #support.band{padding-top:0!important}
 html body #support>.wrap{padding-top:0!important;margin-top:0!important}html body #support .pt{margin-top:0!important}html body #support.band{padding-top:0!important}
 html body section#support.band{padding-top:0!important}
+html body #support .pt-card{background:transparent!important}
+html body #support .pt-band{background:#253e38!important;box-shadow:0 0 0 100vmax #253e38!important}
+@media (min-width:861px){html body #support .pt-card{align-items:start!important}html body #support .pt-card .pt-logo{align-self:start!important;margin-top:.1em!important}}
+html body #support .pt-sign{font-family:"Permanent Marker","Marker Felt",cursive!important;font-weight:400!important;letter-spacing:0!important}
+html body #support .pt-form,html body #support .pt-form h3{color:#253e38}
+html body #support .pt-field input,html body #support .pt-field textarea{color:#253e38!important;border-color:#253e38!important}
+html body #support .pt-check input{accent-color:#253e38}
+html body #support .pt-btn{background:#253e38!important}
+html body #support .pt-btn:hover{background:#1b2e29!important}
 </style>
 <script>/* "What's the difference..." box is exactly as wide as "baby is due." above it */(function(){function w(){try{var pj=document.querySelector('section#experts p.lead.lead-b .lb-r .pj'),d=document.querySelector('section#experts p.lead.lead-b .lb-r strong > span');if(!pj||!d)return;if(innerWidth<761){pj.style.removeProperty('width');return}pj.style.removeProperty('width');var r=document.createRange();r.selectNodeContents(d);var x=r.getBoundingClientRect().right-pj.getBoundingClientRect().left;if(x>200)pj.style.setProperty('width',Math.round(x)+'px','important')}catch(e){}}document.addEventListener('DOMContentLoaded',function(){w();setTimeout(w,400);setTimeout(w,1400)});addEventListener('load',w);addEventListener('resize',w);if(document.fonts&&document.fonts.ready)document.fonts.ready.then(w)})();</script>
 <script>/* signature counter: reads signatures.json ({"count":N,"min_to_show":M}); hidden until count reaches min_to_show */(function(){var el=document.getElementById('pt-count');if(!el||!window.fetch)return;fetch('signatures.json',{cache:'no-cache'}).then(function(r){return r.ok?r.json():null}).then(function(d){if(!d)return;var n=parseInt(d.count,10),m=parseInt(d.min_to_show,10);if(isNaN(n)||n<1||n<(isNaN(m)?1:m))return;el.innerHTML='<strong>'+n.toLocaleString('en-AU')+'</strong> '+(n===1?'person has':'people have')+' signed';el.hidden=false}).catch(function(){})})();</script>
