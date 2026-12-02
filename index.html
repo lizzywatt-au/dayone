@@ -2572,6 +2572,8 @@ html body .lead-b #fn-1a-d{margin-top:0!important}
 html body section#experts p.lead.lead-b .lb-h .lb-s6 .s6-box b{font-size:clamp(84px,13.4vw,215px)!important;margin-top:-.6vw!important;margin-bottom:0!important}
 html body section#experts p.lead.lead-b .lb-h .lb-s6 .s6-box em:first-child{font-size:clamp(30px,4.6vw,90px)!important}}
 @media (min-width:861px){html body section#experts p.lead.lead-b .lb-h2,html body section#experts p.lead.lead-b .lb-d,html body section#experts p.lead.lead-b .lb-a{text-align:right!important}}
+/* desktop: the curved edge above "Only Australia" is now a straight line */
+@media (min-width:861px){html body section#problem p.gl2-aus{clip-path:none!important;margin-top:clamp(32px,4vw,56px)!important}html body section#problem p.gl2-aus>i.gl2-sh{display:none!important}html body section#problem p.gl2-aus>span:first-of-type{padding-top:clamp(28px,3.2vw,48px)!important}}
 </style>
 <script>/* "What's the difference..." box is exactly as wide as "baby is due." above it */(function(){function w(){try{var pj=document.querySelector('section#experts p.lead.lead-b .lb-r .pj'),d=document.querySelector('section#experts p.lead.lead-b .lb-r strong > span');if(!pj||!d)return;if(innerWidth<761){pj.style.removeProperty('width');return}pj.style.removeProperty('width');var r=document.createRange();r.selectNodeContents(d);var x=r.getBoundingClientRect().right-pj.getBoundingClientRect().left;if(x>200)pj.style.setProperty('width',Math.round(x)+'px','important')}catch(e){}}document.addEventListener('DOMContentLoaded',function(){w();setTimeout(w,400);setTimeout(w,1400)});addEventListener('load',w);addEventListener('resize',w);if(document.fonts&&document.fonts.ready)document.fonts.ready.then(w)})();</script>
 <script>/* signature counter: reads signatures.json ({"count":N,"min_to_show":M}); hidden until count reaches min_to_show */(function(){var el=document.getElementById('pt-count');if(!el||!window.fetch)return;fetch('signatures.json',{cache:'no-cache'}).then(function(r){return r.ok?r.json():null}).then(function(d){if(!d)return;var n=parseInt(d.count,10),m=parseInt(d.min_to_show,10);if(isNaN(n)||n<1||n<(isNaN(m)?1:m))return;el.innerHTML='<strong>'+n.toLocaleString('en-AU')+'</strong> '+(n===1?'person has':'people have')+' signed';el.hidden=false}).catch(function(){})})();</script>
@@ -2606,7 +2608,7 @@ function cr(t){var t2=t*t,t3=t2*t;return[(-t3+2*t2-t)/2,(3*t3-5*t2+2)/2,(-3*t3+4
 function fit(){
 var p=document.querySelector('section#problem p.gl2-aus'),c1=document.getElementById('cmp-toggle'),c2=document.getElementById('ca-toggle');
 if(!p||!c1||!c2)return;
-if(innerWidth<861){p.style.removeProperty('clip-path');return}
+p.style.removeProperty('clip-path');return; /* straight edge: the wavy clip-path below is no longer applied */
 var pr=p.getBoundingClientRect();if(!pr.width)return;
 var k=innerWidth/1495,a=c1.getBoundingClientRect(),b=c2.getBoundingClientRect();
 var y1=(a.top+a.bottom)/2-pr.top,y2=(b.top+b.bottom)/2-pr.top,x1=a.left-pr.left,x2=b.left-pr.left,L=-pr.left,W=pr.width,H=pr.height;
