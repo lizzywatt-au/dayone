@@ -1036,7 +1036,7 @@ html body section#experts div#economy.biz p.bz2-k{color:#253e38!important;font-s
     <div class="cmp-gap"><span>Mind the gap</span></div>
    </div>
    <div class="cmp-row">
-    <div class="cmp-bar cmp-12"><span class="mk"><strong>Australia&rsquo;s waiting period for parental leave is 12 months</strong></span><button type="button" class="cmp-plus" id="nes-toggle" aria-expanded="false" aria-controls="nes-note" aria-label="Why 12 months? Show the explanation"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M8 3v10M3 8h10" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg></button></div>
+    <div class="cmp-bar cmp-12"><span class="mk"><strong>Australia&rsquo;s waiting period for parental leave is 12 months</strong></span><button type="button" class="cmp-plus" id="nes-toggle" aria-expanded="false" aria-controls="nes-note" aria-label="Why 12 months? Show the explanation"><span class="pj-ctl" aria-hidden="true"></span><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M8 3v10M3 8h10" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg></button></div>
    </div>
    <div class="cmp-note" id="nes-note" hidden><p>Under the National Employment Standards (NES) in the Fair Work Act, an employee must have worked for the same employer for 12 months before they can take unpaid parental leave and be guaranteed their job back. Around 85% of employers follow the NES.</p></div>
   </div>
@@ -2740,4 +2740,18 @@ html body .pj-bar #pj-toggle2:hover svg,html body .pj-bar #pj-toggle2:focus-visi
 var r=document.createRange();r.selectNodeContents(c);var tx=r.getBoundingClientRect().left-b.getBoundingClientRect().left+(parseFloat(getComputedStyle(b).marginLeft)||0);document.documentElement.style.setProperty("--pj-tx",Math.max(0,Math.round(r.getBoundingClientRect().left-document.querySelector(".pj-bar2").getBoundingClientRect().left))+"px")}
 addEventListener("load",function(){f();setTimeout(f,400);setTimeout(f,1500)});addEventListener("resize",f);if(document.fonts&&document.fonts.ready)document.fonts.ready.then(f);f()})();</script>
 <style>/* crisper text in the two grey pills (desktop) */@media (min-width:861px){html body section#problem #cmp-toggle .acc-t,html body section#problem #ca-toggle .acc-t,html body section#problem #cmp-toggle .acc-t *,html body section#problem #ca-toggle .acc-t *{color:#fff!important;font-weight:500!important;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;text-rendering:optimizeLegibility}html body section#problem #cmp-toggle .acc-t strong{font-weight:900!important}}</style>
+<style>/* waiting-period bar: same Details/Close control as the other bars */
+html body #statement .cmp .cmp-12 .mk{margin-right:auto!important}
+html body #statement .cmp-plus{margin-left:auto!important;display:flex!important;align-items:center!important;gap:0}
+html body #statement .cmp-plus .pj-ctl{flex:0 0 auto;font-size:14px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:#f7b09c;padding-right:14px;white-space:nowrap}
+html body #statement .cmp-plus .pj-ctl::after{content:"Details"}
+html body #statement .cmp-plus[aria-expanded="true"] .pj-ctl::after{content:"Close"}
+html body #statement .cmp-plus svg{box-sizing:border-box!important;flex:0 0 auto;width:44px!important;height:44px!important;padding:12px;border:2px solid #f5e9d7;border-radius:50%;transition:background .15s,color .15s,transform .2s}
+html body #statement .cmp-plus:hover svg,html body #statement .cmp-plus:focus-visible svg{background:#f5e9d7;color:#000}
+html body #statement .cmp-plus:focus-visible{outline:none!important}
+@media (min-width:861px){html body section#statement .cmp .cmp-bar.cmp-12{padding-right:var(--pj-rx,calc(var(--pj-tx,43px) + clamp(14px,2.4vw,32px)))!important}}
+@media (max-width:760px){html body #statement .cmp-plus .pj-ctl{display:none}html body #statement .cmp-plus svg{width:38px!important;height:38px!important;padding:10px}}
+</style>
+<script>(function(){function f(){var s=document.querySelector("#pj-toggle svg"),r=document.documentElement;if(!s||innerWidth<861){r.style.removeProperty("--pj-rx");return}var cw=r.clientWidth;r.style.setProperty("--pj-rx",Math.max(0,Math.round(cw-s.getBoundingClientRect().right))+"px")}
+addEventListener("load",function(){f();setTimeout(f,400);setTimeout(f,1500)});addEventListener("resize",f);if(document.fonts&&document.fonts.ready)document.fonts.ready.then(f);try{new ResizeObserver(f).observe(document.documentElement)}catch(e){}f()})();</script>
 </body></html>
