@@ -2580,7 +2580,7 @@ html body section#experts p.lead.lead-b .in-br2{display:none}
 <script>(function(){var b=document.getElementById('ca-toggle'),c=document.getElementById('ca-body');if(!b||!c)return;b.addEventListener('click',function(){var o=b.getAttribute('aria-expanded')==='true';b.setAttribute('aria-expanded',String(!o));if(o){c.setAttribute('hidden','')}else{c.removeAttribute('hidden')}b.closest('.ca-row').classList.toggle('is-open',!o);var l=b.querySelector('.acc-l');if(l)l.textContent=o?'See their laws':'Hide their laws'})})();</script>
 <script>/* dad-and-baby photo: top-left with a big rounded corner. On desktop the photo is a float with a matching shape-outside, so every line of text wraps around the curve (starting further left as the curve recedes) and fills the beige space. */
 (function(){var Q='section#experts p.lead.lead-b';
-function bz(u){var v=1-u,P=[[.97,0],[.83,.16],[.70,.55],[.42,1]];return[v*v*v*P[0][0]+3*v*v*u*P[1][0]+3*v*u*u*P[2][0]+u*u*u*P[3][0],v*v*v*P[0][1]+3*v*v*u*P[1][1]+3*v*u*u*P[2][1]+u*u*u*P[3][1]]}
+function bz(u){var v=1-u,P=[[1,0],[.97,.35],[.72,.45],[.42,1]];return[v*v*v*P[0][0]+3*v*v*u*P[1][0]+3*v*u*u*P[2][0]+u*u*u*P[3][0],v*v*v*P[0][1]+3*v*v*u*P[1][1]+3*v*u*u*P[2][1]+u*u*u*P[3][1]]}
 function run(){var p=document.querySelector(Q),i=p&&p.querySelector('.lb-img');if(!i)return;var S=i.style;
 if(innerWidth<861){['clip-path','shape-outside','shape-margin','width','height','margin-left'].forEach(function(k){S.removeProperty(k)});if(p.lastElementChild!==i)p.appendChild(i);return}
 if(p.firstElementChild!==i)p.insertBefore(i,p.firstChild);
