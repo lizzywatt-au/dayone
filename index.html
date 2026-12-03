@@ -2846,4 +2846,13 @@ html body #support .pt-box>.pt-small{font-size:12.5px!important}
 .pj-sharecopy{display:none!important}
 @media (max-width:760px){html body .pj-bar4:not(.pj-sharecopy)>.pj-share{display:none!important}html body .pj-bar.pj-sharecopy{display:flex!important}}
 </style>
+<style>/* phones: share icons sit directly on the black bar (no beige box) */
+@media (max-width:760px){
+html body .pj-bar.pj-sharecopy{padding-bottom:0!important;border-bottom:0!important}html body #about-bar{border-top:0!important;box-shadow:none!important;margin-top:-1px!important}
+html body .pj-bar.pj-sharecopy .pj-share{background:transparent!important;width:auto!important;justify-content:flex-start!important;padding:18px 0 0 !important;gap:14px!important}
+html body .pj-bar.pj-sharecopy .sh-i{background:#f5e9d7!important;color:#000!important}
+html body .pj-bar.pj-sharecopy .sh-i:hover,html body .pj-bar.pj-sharecopy .sh-i:focus-visible{background:#c04e34!important;color:#fff!important}
+html body .pj-bar.pj-sharecopy .sh-i:focus-visible{outline-color:#f5e9d7!important}
+}
+</style>
 </body></html>
