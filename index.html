@@ -1049,7 +1049,7 @@ html body section#experts div#economy.biz p.bz2-k{color:#253e38!important;font-s
  <div class="wrap gl">
   <h2 id="worst-h" class="gl-h">Is it the worst in the world?</h2>
   <div class="gl2-row">
-   <p class="gl2-lead">47 of 51 countries with national laws guarantee <strong>day one maternity leave</strong> &ndash; time off to give birth, recover and care for a newborn<span class="ph-hide">, no matter how long she&rsquo;s been in the job</span>.</p>
+   <p class="gl2-lead"><span class="ln">47 of 51 countries with</span> <span class="ln">national laws guarantee</span> <span class="ln"><strong>day one maternity leave.</strong></span></p>
    <div class="gl2-stats" role="list">
     <div class="gl2-stat" role="listitem"><b>92%</b><i class="gl2-bar" aria-hidden="true"><u style="width:92%"></u></i></div>
    </div>
@@ -2580,7 +2580,7 @@ html body section#experts p.lead.lead-b .in-br2{display:none}
 <script>(function(){var b=document.getElementById('ca-toggle'),c=document.getElementById('ca-body');if(!b||!c)return;b.addEventListener('click',function(){var o=b.getAttribute('aria-expanded')==='true';b.setAttribute('aria-expanded',String(!o));if(o){c.setAttribute('hidden','')}else{c.removeAttribute('hidden')}b.closest('.ca-row').classList.toggle('is-open',!o);var l=b.querySelector('.acc-l');if(l)l.textContent=o?'See their laws':'Hide their laws'})})();</script>
 <script>/* dad-and-baby photo: top-left with a big rounded corner. On desktop the photo is a float with a matching shape-outside, so every line of text wraps around the curve (starting further left as the curve recedes) and fills the beige space. */
 (function(){var Q='section#experts p.lead.lead-b';
-function bz(u){var v=1-u,P=[[.97,0],[.83,.16],[.70,.55],[.42,1]];return[v*v*v*P[0][0]+3*v*v*u*P[1][0]+3*v*u*u*P[2][0]+u*u*u*P[3][0],v*v*v*P[0][1]+3*v*v*u*P[1][1]+3*v*u*u*P[2][1]+u*u*u*P[3][1]]}
+function bz(u){var v=1-u,P=[[1,0],[.97,.35],[.72,.45],[.42,1]];return[v*v*v*P[0][0]+3*v*v*u*P[1][0]+3*v*u*u*P[2][0]+u*u*u*P[3][0],v*v*v*P[0][1]+3*v*v*u*P[1][1]+3*v*u*u*P[2][1]+u*u*u*P[3][1]]}
 function run(){var p=document.querySelector(Q),i=p&&p.querySelector('.lb-img');if(!i)return;var S=i.style;
 if(innerWidth<861){['clip-path','shape-outside','shape-margin','width','height','margin-left'].forEach(function(k){S.removeProperty(k)});if(p.lastElementChild!==i)p.appendChild(i);return}
 if(p.firstElementChild!==i)p.insertBefore(i,p.firstChild);
@@ -2622,8 +2622,11 @@ function viol(r){var v=0;for(var i=0;i<r.length;i++){v=Math.max(v,r[i][1]-lim(r[
 var tau0=tau,B0=dq/(1-Math.exp(-D/tau0)),v0=viol(mk(tau0,B0)),Dl=B0*(1-Math.exp(-E/tau0))-(v0>0?v0+2:0);
 /* the sweep from the first pill to the right edge keeps the same total drop (Dl) but is drawn as ONE arc whose slope falls steadily (constant curvature), so the pieces seen between the pills and below the second pill line up. sEnd = slope at the right edge; raised only as far as needed to clear the heading. */
 function mq(r){var sE=r*2*Dl/E,s0=2*Dl/E-sE;var q=[],N=240;for(var i=0;i<=N;i++){var x=L+(W-L)*i/N,u=x-x1,y;if(u>=0)y=y1+s0*u-(s0-sE)*u*u/(2*E);else{var us=L-x1,ys=y1-s0*Math.abs(us)/2;y=u<=us?ys:ys+s0*(u-us)*(u-us)/(2*Math.abs(us))}q.push([x,y])}return q}
-var rlo=.2,rhi=1,pts,v;if(viol(mq(rhi))>0){pts=mq(rhi);v=viol(pts)}else{if(viol(mq(rlo))<=0)rhi=rlo;else for(var it3=0;it3<40;it3++){var rm=(rlo+rhi)/2;if(viol(mq(rm))>0)rlo=rm;else rhi=rm}pts=mq(rhi);v=0}
-if(v>0){for(var i=0;i<pts.length;i++){var t=Math.min(1,Math.max(0,(pts[i][0]-x2)/320));t=t*t*(3-2*t);pts[i][1]-=(v+2)*t}}
+function mg(s0,sE){var q=[],N=240;for(var i=0;i<=N;i++){var x=L+(W-L)*i/N,u=x-x1,y;if(u>=0)y=y1+s0*u-(s0-sE)*u*u/(2*E);else{var us=L-x1,ys=y1-s0*Math.abs(us)/2;y=u<=us?ys:ys+s0*(u-us)*(u-us)/(2*Math.abs(us))}q.push([x,y])}return q}
+/* pick the arc by search: always concave (slope only ever falls, never rebounds after the second pill), tucked behind the second pill, clear of the heading, and as close as possible to the intended sweep */
+var y2t=b.top-pr.top+8,y2b=b.bottom-pr.top-8,sMid=2*Dl/E,best=null,bs=1e18,fb=null,fv=1e18;
+for(var i5=0;i5<=24;i5++){var sE=sMid*1.6*i5/24;for(var j5=0;j5<=60;j5++){var s0=sE+sMid*2.4*j5/60;if(s0<sE)continue;var q=mg(s0,sE),vv=viol(q);if(vv<fv){fv=vv;fb=q}if(vv>0)continue;var u2=x2-x1,y2c=y1+s0*u2-(s0-sE)*u2*u2/(2*E);var pen=y2c<y2t?y2t-y2c:(y2c>y2b?y2c-y2b:0);var drop=(s0+sE)*E/2,sc=Math.abs(drop-Dl)+Math.abs(s0-(2*Dl/E)*.75)*E*.3+pen*8;if(sc<bs){bs=sc;best=q}}}
+var pts=best||fb,v=best?0:fv;
 for(var pass=0;pass<8;pass++){for(var i=1;i<pts.length-1;i++){pts[i][1]=(pts[i-1][1]+2*pts[i][1]+pts[i+1][1])/4}}
 var poly='polygon('+pts.map(function(q){return q[0].toFixed(1)+'px '+Math.max(0,q[1]).toFixed(1)+'px'}).join(',')+','+W.toFixed(1)+'px '+H.toFixed(1)+'px,'+L.toFixed(1)+'px '+H.toFixed(1)+'px)';
 p.style.setProperty('clip-path',poly,'important');
@@ -2677,4 +2680,11 @@ for(var i=0;i<kids.length;i++){if(kids[i]===t)continue;var m=getComputedStyle(ki
 var gap=parseFloat(cs.columnGap)||0,avail=content-others-gap*(kids.length-1)-12,r=document.createRange();r.selectNodeContents(t);var w=r.getBoundingClientRect().width,fs=parseFloat(getComputedStyle(t).fontSize);
 if(w>avail&&avail>0){t.style.setProperty("font-size",Math.max(13,Math.floor(fs*avail/w*10)/10)+"px","important")}}catch(e){}}
 addEventListener("load",function(){fit();setTimeout(fit,300)});addEventListener("resize",fit);if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fit);try{new ResizeObserver(fit).observe(document.documentElement)}catch(e){}b.addEventListener("click",function(){setTimeout(fit,0)});setTimeout(fit,100);fit()})();</script>
+<style>/* 92% block: short three-line statement whose height matches the 92% figure exactly (desktop) */
+@media (min-width:861px){html body section#problem .gl2-row:first-of-type p.gl2-lead .ln{display:block;white-space:nowrap}}
+</style>
+<script>(function(){function f(){var r=document.querySelector("section#problem .gl2-row:first-of-type"),l=r&&r.querySelector(".gl2-lead"),n=r&&r.querySelector(".gl2-stat b");if(!l||!n)return;
+if(innerWidth<861){["font-size","line-height","margin-top"].forEach(function(p){l.style.removeProperty(p)});return}
+var F=parseFloat(getComputedStyle(n).fontSize),fs=.2325*F;l.style.setProperty("font-size",fs.toFixed(2)+"px","important");l.style.setProperty("line-height","1.2","important");l.style.setProperty("margin-top",(.012*F).toFixed(2)+"px","important");l.style.setProperty("padding-top","0","important")}
+addEventListener("load",function(){f();setTimeout(f,300)});addEventListener("resize",f);if(document.fonts&&document.fonts.ready)document.fonts.ready.then(f);try{new ResizeObserver(f).observe(document.documentElement)}catch(e){}f()})();</script>
 </body></html>
