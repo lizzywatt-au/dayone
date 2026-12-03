@@ -2906,4 +2906,7 @@ html body #support .pt-box input[type=checkbox]:focus-visible{outline:none;box-s
 <style>/* all black/cream bars use the same text size as the "47 of 51 countries" line (desktop) */
 @media (min-width:861px){html body #statement .cmp .cmp-9 .mk,html body #statement .cmp .cmp-12 .mk,html body #statement .cmp .cmp-9 .mk strong,html body #statement .cmp .cmp-12 .mk strong,html body #statement .cmp .cmp-9 .mk *,html body .pj-bar .pj-btn .pj-bt,html body .pj-bar .pj-cta{font-size:var(--bar-fs,26px)!important}}
 </style>
+<style>/* desktop: no "Sign the petition" tab on the Job protection bar; its text starts on the content edge */
+@media (min-width:861px){html body div.pj-bar:has(#pj-toggle) .pj-cta{display:none!important}html body div.pj-bar:has(#pj-toggle):not(#x) .pj-btn{padding-left:var(--edge,45px)!important}}
+</style>
 </body></html>
