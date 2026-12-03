@@ -2909,4 +2909,8 @@ html body #support .pt-box input[type=checkbox]:focus-visible{outline:none;box-s
 <style>/* desktop: no "Sign the petition" tab on the Job protection bar; its text starts on the content edge */
 @media (min-width:861px){html body div.pj-bar:has(#pj-toggle){position:relative!important}html body div.pj-bar:has(#pj-toggle) .pj-cta{position:absolute!important;left:0!important;top:0!important;height:100%!important;visibility:hidden!important;pointer-events:none!important}html body div.pj-bar.pj-bar2 .pj-cta{display:none!important}html body div.pj-bar.pj-bar2:not(#x) .pj-btn{padding-left:var(--edge,45px)!important}html body div.pj-bar:has(#pj-toggle):not(#x) .pj-btn{padding-left:var(--edge,45px)!important}}
 </style>
+<style>/* desktop: 92% row and "Only Australia" block sit as far from the left edge as "More than" does from the right */
+@media (min-width:861px){html body section#problem .gl2-row:not(.ca-row):not(#x),html body section#problem h2.gl-h:not(#x),html body section#problem p.gl2-aus:not(#x)>span{position:relative!important;left:var(--mt-shift,0px)!important}}
+</style>
+<script>(function(){function f(){var r=document.documentElement,h=document.querySelector(".lb-h"),w=document.querySelector("#problem .gl2-row:not(.ca-row)");if(innerWidth<861||!h||!w){r.style.removeProperty("--mt-shift");return}r.style.removeProperty("--mt-shift");var gap=r.clientWidth-h.getBoundingClientRect().right,L=w.getBoundingClientRect().left;r.style.setProperty("--mt-shift",Math.round(gap-L)+"px")}addEventListener("load",function(){f();setTimeout(f,400);setTimeout(f,1500)});addEventListener("resize",f);if(document.fonts&&document.fonts.ready)document.fonts.ready.then(f);f()})();</script>
 </body></html>
