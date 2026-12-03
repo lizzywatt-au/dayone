@@ -2772,6 +2772,11 @@ html body .pj-bar #pj-toggle4:hover svg,html body .pj-bar #pj-toggle4:focus-visi
 <style>/* open waiting-period bar: heading lines up with the explanation text below */
 @media (min-width:700px){html body #statement .cmp .cmp-12:has(#nes-toggle[aria-expanded="true"]){padding-left:calc((100vw - 100cqw)/2 + 3.2cqw + 28px)!important}}
 </style>
+<style>/* header pills span the logo's "DAY ONE" top to the bottom of "PARENTAL LEAVE" */
+@media (min-width:761px){html body .topbar{align-items:stretch!important}html body .topbar .nav{align-self:stretch!important;align-content:stretch;grid-template-rows:1fr 1fr;align-items:stretch!important;margin-top:var(--nv-t,0px);margin-bottom:var(--nv-b,0px)}html body .topbar .nav a{display:flex;align-items:center;justify-content:center}}
+@media (min-width:761px) and (max-width:1199px){html body .topbar .nav a{padding-top:4px!important;padding-bottom:4px!important}}
+</style>
+<script>(function(){var l=document.querySelector(".topbar .logo svg"),n=document.querySelector(".topbar .nav");if(!l||!n)return;function f(){var h=l.getBoundingClientRect().height;n.style.setProperty("--nv-t",(h*.116).toFixed(1)+"px");n.style.setProperty("--nv-b",(h*.036).toFixed(1)+"px")}f();addEventListener("resize",f);addEventListener("load",f);if(document.fonts&&document.fonts.ready)document.fonts.ready.then(f)})();</script>
 <style>/* petition logo: "DAY ONE" letters the same height as the "Support the call to:" heading */
 @media (min-width:861px){html body #support .pt-card .pt-logo{width:calc(clamp(30px,3.4vw,50px)*4.5)!important;margin-top:calc(clamp(30px,3.4vw,50px)*.17)!important}}
 </style>
