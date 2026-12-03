@@ -2789,6 +2789,7 @@ html body #support .pt-stories,html body #support .pt-stories .st-eyebrow,html b
 html body #support .pt-stories .st-nav button{color:#000!important;border-color:rgba(0,0,0,.5)!important}
 html body #support .pt-stories .st-nav button:hover,html body #support .pt-stories .st-nav button:focus-visible{background:rgba(0,0,0,.07)!important}
 html body #support .pt-stories .st-dots i:not(.on){background:rgba(0,0,0,.25)!important}
+</style>
 <style>/* petition card: white instead of beige */
 html body #support .pt-form{background:#fff!important}
 </style>
@@ -2836,6 +2837,7 @@ html body #support .pt-box>.pt-small{font-size:12.5px!important}
 </style>
 <style>/* phones: "It’s when the baby is due." on one line */
 @media (max-width:760px){html body section#experts p.lead.lead-b .lb-r strong{white-space:nowrap!important;font-size:min(34px,calc((100vw - 36px)/11.8))!important}html body section#experts p.lead.lead-b .lb-r strong .l1{display:inline!important}}
+</style>
 <style>/* phones: no "Sign the petition" button in the job-protection bar */
 @media (max-width:760px){html body .pj-bar:has(#pj-toggle)>.pj-cta{display:none!important}}
 </style>
@@ -2855,4 +2857,19 @@ html body .pj-bar.pj-sharecopy .sh-i:hover,html body .pj-bar.pj-sharecopy .sh-i:
 html body .pj-bar.pj-sharecopy .sh-i:focus-visible{outline-color:#f5e9d7!important}
 }
 </style>
+<style>/* phones: "We compared..." box moves above the 92% / "47 of 51" block; "Only Australia" text same size as the "47 of 51" text */
+@media (max-width:760px){
+html body section#problem .gl{display:flex!important;flex-direction:column}
+html body section#problem .gl>.gl-h{order:-3}
+html body section#problem .gl>.acc-cards{order:-2}
+html body section#problem .gl>.gl2-row:not(.ca-row){order:-1}
+html body section#problem .gl>*{order:0}
+html body section#problem .gl>.gl-h{order:-3!important}
+html body section#problem .gl>.acc-cards{order:-2!important}
+html body section#problem .gl>.gl2-row:not(.ca-row){order:-1!important}
+html body section#problem p.gl2-aus,html body section#problem p.gl2-aus>span,html body section#problem p.gl2-aus mark{font-size:var(--aus-fs,18px)!important;line-height:1.3!important;letter-spacing:normal!important}
+html body section#problem p.gl2-aus>span{font-weight:500!important}
+}
+</style>
+<script>/* phones: "Only Australia" text follows the "47 of 51" text size */(function(){function f(){try{var l=document.querySelector("#problem .gl2-lead"),a=document.querySelector("#problem .gl2-aus");if(!l||!a)return;a.style.setProperty("--aus-fs",getComputedStyle(l).fontSize)}catch(e){}}f();addEventListener("resize",f);addEventListener("load",f);setTimeout(f,800);if(document.fonts&&document.fonts.ready)document.fonts.ready.then(f)})();</script>
 </body></html>
