@@ -1049,7 +1049,7 @@ html body section#experts div#economy.biz p.bz2-k{color:#253e38!important;font-s
  <div class="wrap gl">
   <h2 id="worst-h" class="gl-h">Is it the worst in the world?</h2>
   <div class="gl2-row">
-   <p class="gl2-lead"><span class="ln">47 of 51 countries with</span> <span class="ln">national laws guarantee</span> <span class="ln"><strong>day one maternity leave.</strong></span></p>
+   <p class="gl2-lead">47 of 51 countries with national laws guarantee <strong>day one maternity leave</strong> &ndash; the right for pregnant women to take time off to give birth, regardless of how long she&rsquo;s been on the job.</p>
    <div class="gl2-stats" role="list">
     <div class="gl2-stat" role="listitem"><b>92%</b><i class="gl2-bar" aria-hidden="true"><u style="width:92%"></u></i></div>
    </div>
@@ -2695,12 +2695,19 @@ for(var i=0;i<kids.length;i++){if(kids[i]===t)continue;var m=getComputedStyle(ki
 var gap=parseFloat(cs.columnGap)||0,avail=content-others-gap*(kids.length-1)-12,r=document.createRange();r.selectNodeContents(t);var w=r.getBoundingClientRect().width,fs=parseFloat(getComputedStyle(t).fontSize);
 if(w>avail&&avail>0){t.style.setProperty("font-size",Math.max(13,Math.floor(fs*avail/w*10)/10)+"px","important")}}catch(e){}}
 addEventListener("load",function(){fit();setTimeout(fit,300)});addEventListener("resize",fit);if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fit);try{new ResizeObserver(fit).observe(document.documentElement)}catch(e){}b.addEventListener("click",function(){setTimeout(fit,0)});setTimeout(fit,100);fit()})();</script>
-<style>/* 92% block: short three-line statement whose height matches the 92% figure exactly (desktop) */
-@media (min-width:861px){html body section#problem .gl2-row:first-of-type p.gl2-lead .ln{display:block;white-space:nowrap}}
-</style>
-<script>(function(){function f(){var r=document.querySelector("section#problem .gl2-row:first-of-type"),l=r&&r.querySelector(".gl2-lead"),n=r&&r.querySelector(".gl2-stat b");if(!l||!n)return;
-if(innerWidth<861){["font-size","line-height","margin-top"].forEach(function(p){l.style.removeProperty(p)});return}
-var F=parseFloat(getComputedStyle(n).fontSize),fs=.2325*F;l.style.setProperty("font-size",fs.toFixed(2)+"px","important");l.style.setProperty("line-height","1.2","important");l.style.setProperty("margin-top",(.012*F).toFixed(2)+"px","important");l.style.setProperty("padding-top","0","important")}
+<script>/* 92% block (desktop): the statement and the 92% figure end up exactly the same height: the text is sized for a comfortable line length and the figure is scaled so its digits span the same top-to-baseline distance as the text block */
+(function(){function f(){var r=document.querySelector("section#problem .gl2-row:first-of-type"),l=r&&r.querySelector(".gl2-lead"),n=r&&r.querySelector(".gl2-stat b");if(!l||!n)return;
+var au=document.querySelector("section#problem p.gl2-aus"),mk=au&&au.querySelector("mark");
+["font-size","line-height","margin-top","padding-top"].forEach(function(p){l.style.removeProperty(p)});n.style.removeProperty("font-size");if(au){au.style.removeProperty("font-size");if(mk)mk.style.removeProperty("font-size")}
+if(innerWidth<861)return;
+var M=mk?parseFloat(getComputedStyle(mk).fontSize):0,F0=parseFloat(getComputedStyle(n).fontSize),lh=1.25,cap=.727,fs=.19*F0,F=F0,lo=F0*.85,hi=F0*1.22;
+for(var it=0;it<14;it++){l.style.setProperty("font-size",fs.toFixed(2)+"px","important");l.style.setProperty("line-height",String(lh),"important");n.style.setProperty("font-size",F.toFixed(2)+"px","important");
+var lines=Math.max(1,Math.round(l.getBoundingClientRect().height/(fs*lh))),Fn=((lines-1)*lh+cap)*fs/cap;
+if(Fn>hi){fs*=.95;continue}if(Fn<lo){fs*=1.04;continue}
+if(Math.abs(Fn-F)<.4)break;F=Fn}
+n.style.setProperty("font-size",F.toFixed(2)+"px","important");
+l.style.setProperty("margin-top",(.047*F-((lh-1.21)/2+.242)*fs).toFixed(2)+"px","important");l.style.setProperty("padding-top","0","important");
+if(au){au.style.setProperty("font-size",fs.toFixed(2)+"px","important");if(mk&&M)mk.style.setProperty("font-size",M.toFixed(2)+"px","important")}}
 addEventListener("load",function(){f();setTimeout(f,300)});addEventListener("resize",f);if(document.fonts&&document.fonts.ready)document.fonts.ready.then(f);try{new ResizeObserver(f).observe(document.documentElement)}catch(e){}f()})();</script>
 <style>/* slightly larger supporting text beside the photo (desktop) */@media (min-width:861px){html body section#experts p.lead.lead-b .lb-h .lb-h2,html body section#experts p.lead.lead-b .lb-h .lb-h2 *,html body section#experts p.lead.lead-b .lb-a .lb-d,html body section#experts p.lead.lead-b .lb-a .lb-d *{font-size:clamp(21.5px,2.16vw,34.5px)!important}}</style>
 <style>/* "Women are being locked in..." band: the purple panel starts exactly where the "Sign the petition" box ends; the heading lines up with the petition text */@media (min-width:861px){html body section#experts div.imp-band:not(.imp-band2) h3.imp-h{box-sizing:border-box}}</style>
@@ -2724,4 +2731,5 @@ html body .pj-bar #pj-toggle2:hover svg,html body .pj-bar #pj-toggle2:focus-visi
 <script>(function(){function f(){var c=document.querySelector(".pj-bar:not(.pj-bar2) .pj-cta"),b=document.querySelector(".pj-bar2 .pj-btn");if(!c||!b)return;if(innerWidth<861){document.documentElement.style.removeProperty("--pj-tx");return}
 var r=document.createRange();r.selectNodeContents(c);var tx=r.getBoundingClientRect().left-b.getBoundingClientRect().left+(parseFloat(getComputedStyle(b).marginLeft)||0);document.documentElement.style.setProperty("--pj-tx",Math.max(0,Math.round(r.getBoundingClientRect().left-document.querySelector(".pj-bar2").getBoundingClientRect().left))+"px")}
 addEventListener("load",function(){f();setTimeout(f,400);setTimeout(f,1500)});addEventListener("resize",f);if(document.fonts&&document.fonts.ready)document.fonts.ready.then(f);f()})();</script>
+<style>/* crisper text in the two grey pills (desktop) */@media (min-width:861px){html body section#problem #cmp-toggle .acc-t,html body section#problem #ca-toggle .acc-t,html body section#problem #cmp-toggle .acc-t *,html body section#problem #ca-toggle .acc-t *{color:#fff!important;font-weight:500!important;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;text-rendering:optimizeLegibility}html body section#problem #cmp-toggle .acc-t strong{font-weight:900!important}}</style>
 </body></html>
