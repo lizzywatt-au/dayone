@@ -1038,7 +1038,7 @@ html body section#experts div#economy.biz p.bz2-k{color:#253e38!important;font-s
    <div class="cmp-row">
     <div class="cmp-bar cmp-12"><span class="mk"><strong>Australia&rsquo;s waiting period for parental leave is 12 months</strong></span><button type="button" class="cmp-plus" id="nes-toggle" aria-expanded="false" aria-controls="nes-note" aria-label="Why 12 months? Show the explanation"><span class="pj-ctl" aria-hidden="true"></span><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M8 3v10M3 8h10" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg></button></div>
    </div>
-   <div class="cmp-note" id="nes-note" hidden><p>Under the National Employment Standards (NES) in the Fair Work Act, an employee must have worked for the same employer for 12 months before they can take unpaid parental leave and be guaranteed their job back. Around 85% of employers follow the NES.</p></div>
+   <div class="cmp-note" id="nes-note" hidden><p>Under the Fair Work Act&rsquo;s National Employment Standards (NES), an employee has to work for the same employer for 12 months before she can take unpaid parental leave and be guaranteed her job back. Change jobs, and the 12 months start again. Around 85% of employers follow the NES.</p></div>
   </div>
  </div>
 </section>
@@ -2768,5 +2768,8 @@ html body .pj-bar #pj-toggle5 svg{box-sizing:border-box!important;flex:0 0 auto!
 html body .pj-bar #pj-toggle4:hover svg,html body .pj-bar #pj-toggle4:focus-visible svg,html body .pj-bar #pj-toggle5:hover svg,html body .pj-bar #pj-toggle5:focus-visible svg{background:#f5e9d7;color:#000}
 @media (min-width:861px){html body .pj-bar #pj-toggle4,html body .pj-bar #pj-toggle5{padding-right:var(--pj-rx,32px)!important;box-sizing:border-box!important}}
 @media (max-width:760px){html body .pj-bar #pj-toggle4 .pj-ctl,html body .pj-bar #pj-toggle5 .pj-ctl{display:none}html body .pj-bar #pj-toggle4 svg,html body .pj-bar #pj-toggle5 svg{width:38px!important;height:38px!important;padding:10px;margin-left:10px!important}}
+</style>
+<style>/* open waiting-period bar: heading lines up with the explanation text below */
+@media (min-width:700px){html body #statement .cmp .cmp-12:has(#nes-toggle[aria-expanded="true"]){padding-left:calc((100vw - 100cqw)/2 + 3.2cqw + 28px)!important}}
 </style>
 </body></html>
