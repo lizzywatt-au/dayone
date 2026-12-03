@@ -1790,6 +1790,7 @@ section#experts .biz .biz-split .bs-col p strong{font-weight:800!important}
   <input type="checkbox" name="botcheck" style="display:none" tabindex="-1" autocomplete="off">
   <div class="asks ask-acc"><details class="ask-d"><summary><span class="ask-n">1</span><span class="ask-t">Drop, or gradually shorten, the 12-month test for pregnant women.</span><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M8 3v10M3 8h10" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg></summary><p class="ask-b">Phase it in, starting at 40 weeks.</p></details><details class="ask-d"><summary><span class="ask-n">2</span><span class="ask-t">Extend day one parental leave to dads and partners.</span><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M8 3v10M3 8h10" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg></summary><p class="ask-b">Then extend the shorter wait to them.</p></details><details class="ask-d"><summary><span class="ask-n">3</span><span class="ask-t">Support small business to adapt.</span><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M8 3v10M3 8h10" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg></summary><p class="ask-b">With transition periods.</p></details></div>
   <p class="pt-count" id="pt-count" hidden aria-live="polite"></p>
+  <div class="pt-box">
   
   <div class="pt-row">
    <label class="pt-field">First name<input type="text" name="first_name" autocomplete="given-name" required></label>
@@ -1806,6 +1807,7 @@ section#experts .biz .biz-split .bs-col p strong{font-weight:800!important}
   <button class="pt-btn" type="submit">Add my signature</button>
   <p class="pt-msg" id="pt-msg" role="status" aria-live="polite" style="margin:12px 0 0;font-weight:700"></p>
   <p class="pt-small">Read our <a href="/privacy" style="color:inherit;text-decoration:underline;text-underline-offset:3px">privacy policy</a>.</p>
+  </div>
  </form>
  </div>
  <div class="pt-stories">
@@ -2788,5 +2790,47 @@ html body #support .pt-stories .st-nav button:hover,html body #support .pt-stori
 html body #support .pt-stories .st-dots i:not(.on){background:rgba(0,0,0,.25)!important}
 <style>/* petition card: white instead of beige */
 html body #support .pt-form{background:#fff!important}
+</style>
+<style>/* petition: asks white-on-green, white card only around the form fields */
+html body #support .pt-form{background:transparent!important;box-shadow:none!important;border-radius:0!important;padding:0!important;color:#fff!important}
+html body #support .pt-form .ask-acc,html body #support .pt-form .ask-acc *{color:#fff!important}
+html body #support .pt-form .ask-d{border-bottom:1px solid rgba(255,255,255,.35)!important}
+html body #support .ask-col h2.t,html body #support .pt-card h2{color:#fff!important}
+html body #support .pt-box{background:#fff;border-radius:clamp(18px,2vw,26px);padding:clamp(20px,2.4vw,32px) clamp(20px,2.6vw,36px);margin-top:0;box-shadow:0 18px 44px rgba(0,0,0,.28);color:#253e38}
+html body #support .pt-box,html body #support .pt-box .pt-field,html body #support .pt-box .pt-check,html body #support .pt-box .pt-hint,html body #support .pt-box .pt-small,html body #support .pt-box .pt-small a,html body #support .pt-box .pt-msg{color:#253e38!important}
+html body #support .pt-box .pt-btn{background:#253e38!important;color:#f5e9d7!important}
+html body #support .pt-box .pt-btn:hover{background:#c04e34!important;color:#fff!important}
+@media (min-width:861px){
+html body #support .pt-box{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));column-gap:14px;row-gap:12px;align-items:end}
+html body #support .pt-box .pt-row{display:contents}
+html body #support .pt-box>*{grid-column:1/-1}
+html body #support .pt-box>.pt-row>.pt-field{grid-column:span 1}
+html body #support .pt-box>.pt-check{grid-column:span 2!important;display:flex;margin:0!important;align-self:center}
+html body #support .pt-box>.pt-btn{grid-column:span 2!important;justify-self:end;margin:0!important;padding:11px 26px;min-height:46px}
+html body #support .pt-box>.pt-small,html body #support .pt-box>#pt-msg{margin:0!important;grid-column:1/-1}
+}
+</style>
+<style>/* tighter petition section + black text in the white box */
+html body #support .pt-box,html body #support .pt-box .pt-field,html body #support .pt-box .pt-check,html body #support .pt-box .pt-hint,html body #support .pt-box .pt-small,html body #support .pt-box .pt-small a,html body #support .pt-box .pt-msg{color:#000!important}
+html body #support .pt-box .pt-field input,html body #support .pt-box .pt-field textarea{color:#000!important;border-color:#000!important}
+html body #support .pt-box .pt-btn{background:#000!important;color:#fff!important}
+html body #support .pt-box .pt-btn:hover{background:#c04e34!important}
+html body #support .pt-box .pt-check input{accent-color:#000}
+html body #support .pt-band{padding-top:clamp(14px,1.6vw,22px)!important;padding-bottom:clamp(16px,1.8vw,24px)!important}
+html body #support .pt-card{padding-top:0!important;padding-bottom:0!important;row-gap:clamp(8px,1vw,14px)!important}
+html body #support .pt-card .pt-logo{width:calc(clamp(30px,3.4vw,50px)*3.9)!important}
+html body #support .ask-col h2.t{font-size:clamp(26px,2.8vw,40px)!important}
+html body #support .pt-form .ask-d summary{padding:clamp(7px,.7vw,10px) 0!important;font-size:clamp(15px,1.3vw,18px)!important}
+html body #support .pt-form .ask-acc{margin:0 0 clamp(8px,1vw,12px)!important}
+html body #support .pt-box{padding:clamp(12px,1.3vw,18px) clamp(16px,1.8vw,24px)!important;border-radius:clamp(14px,1.5vw,20px)}
+@media (min-width:861px){
+html body #support .pt-box{row-gap:6px!important;column-gap:12px!important}
+html body #support .pt-box .pt-field{font-size:14px!important;gap:3px}
+html body #support .pt-box .pt-field input{min-height:36px!important;padding:5px 10px!important;font-size:15px!important;border-width:1.5px!important}
+html body #support .pt-box textarea{min-height:44px!important;height:44px!important;padding:6px 10px!important}
+html body #support .pt-box .pt-check{font-size:14px!important}
+html body #support .pt-box>.pt-btn{padding:7px 22px!important;min-height:38px!important;font-size:16px!important}
+html body #support .pt-box>.pt-small{font-size:12.5px!important}
+}
 </style>
 </body></html>
