@@ -590,10 +590,10 @@ html body header#top .topbar .nav a{grid-column:auto!important;width:100%!import
 html body header#top .topbar .nav a[href="#support"]{order:99!important;grid-column:1 / -1!important;white-space:nowrap!important}
 }
 @media (max-width:360px){html body header#top .topbar .nav a{font-size:10.5px!important;padding:6px 6px!important}}
-/* phones: logo fills its column, so it is the same width as the pill buttons beneath it */
+/* phones: logo is exactly as tall as a pill button (the logo no longer sets the row height) */
 @media (max-width:760px){
-html body header#top .topbar .logo{justify-self:stretch!important;width:100%!important}
-html body header#top .topbar .logo svg{width:100%!important;height:auto!important}
+html body header#top .topbar .logo{position:relative!important;align-self:stretch!important;justify-self:stretch!important;width:100%!important}
+html body header#top .topbar .logo svg{position:absolute!important;left:0!important;top:0!important;height:100%!important;width:auto!important;max-width:100%!important}
 }
 /* phones: the cream "Only Australia…" box meets the chart section directly, with no green strip between */
 @media (max-width:760px){
