@@ -1049,7 +1049,7 @@ html body section#experts div#economy.biz p.bz2-k{color:#253e38!important;font-s
  <div class="wrap gl">
   <h2 id="worst-h" class="gl-h">Is it the worst in the world?</h2>
   <div class="gl2-row">
-   <p class="gl2-lead">47 of 51 countries with national laws guarantee <strong>day one maternity leave</strong> &ndash; time off to give birth, recover and care for a newborn<span class="ph-hide">, no matter how long she&rsquo;s been in the job</span>.</p>
+   <p class="gl2-lead"><span class="ln">47 of 51 countries with</span> <span class="ln">national laws guarantee</span> <span class="ln"><strong>day one maternity leave.</strong></span></p>
    <div class="gl2-stats" role="list">
     <div class="gl2-stat" role="listitem"><b>92%</b><i class="gl2-bar" aria-hidden="true"><u style="width:92%"></u></i></div>
    </div>
@@ -2639,4 +2639,11 @@ if(window.ResizeObserver){var p=document.querySelector('section#problem p.gl2-au
 <script>(function(){function al(){var p=document.querySelector('section#experts p.lead-b'),d=p&&p.querySelector('.due');if(!d)return;var els=p.querySelectorAll('.s6-box em,.s6-box b');els.forEach(function(e){e.style.setProperty('margin-left','0px','important')});p.querySelectorAll('.lb-h2,.lb-d').forEach(function(e){e.style.removeProperty('margin-right')});if(innerWidth<861)return;var dr=d.getBoundingClientRect().right;p.querySelectorAll('.lb-h2,.lb-d').forEach(function(e){e.style.setProperty('margin-right','0px','important');var cr=e.getBoundingClientRect().right;e.style.setProperty('margin-right',Math.max(0,Math.round(cr-dr))+'px','important')});els.forEach(function(e){var r=document.createRange();r.selectNodeContents(e);var c=r.getBoundingClientRect();e.style.setProperty('margin-left',Math.round(dr-c.right)+'px','important')})}
 addEventListener('load',al);addEventListener('resize',al);if(document.fonts&&document.fonts.ready)document.fonts.ready.then(al);setTimeout(al,600);setTimeout(al,1800)})();</script>
 <style>/* header curve: the white to the left of the "Only Australia" box is painted by the box itself (clipped by the same curve), not by a separate ::before, so there is no hairline seam where they meet */@media (min-width:861px){html body section#problem p.gl2-aus::before{display:none!important}html body section#problem p.gl2-aus{box-shadow:0 0 0 100vmax #fff!important}}</style>
+<style>/* 92% block: short three-line statement whose height matches the 92% figure exactly (desktop) */
+@media (min-width:861px){html body section#problem .gl2-row:first-of-type p.gl2-lead .ln{display:block;white-space:nowrap}}
+</style>
+<script>(function(){function f(){var r=document.querySelector("section#problem .gl2-row:first-of-type"),l=r&&r.querySelector(".gl2-lead"),n=r&&r.querySelector(".gl2-stat b");if(!l||!n)return;
+if(innerWidth<861){["font-size","line-height","margin-top"].forEach(function(p){l.style.removeProperty(p)});return}
+var F=parseFloat(getComputedStyle(n).fontSize),fs=.2325*F;l.style.setProperty("font-size",fs.toFixed(2)+"px","important");l.style.setProperty("line-height","1.2","important");l.style.setProperty("margin-top",(.012*F).toFixed(2)+"px","important");l.style.setProperty("padding-top","0","important")}
+addEventListener("load",function(){f();setTimeout(f,300)});addEventListener("resize",f);if(document.fonts&&document.fonts.ready)document.fonts.ready.then(f);try{new ResizeObserver(f).observe(document.documentElement)}catch(e){}f()})();</script>
 </body></html>
