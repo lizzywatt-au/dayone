@@ -1069,7 +1069,7 @@ html body section#experts div#economy.biz p.bz2-k{color:#253e38!important;font-s
  </div>
 </section>
 
-<div class="pj-bar"><a class="pj-cta" href="#support">Sign the petition</a><span class="pj"><button type="button" class="pj-btn" id="pj-toggle" aria-expanded="false" aria-controls="pj-panel"><span class="pj-bt">What is job protection, and how does it differ from paid parental leave?</span><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M8 3v10M3 8h10" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg></button><span class="pj-panel" id="pj-panel"><span class="pj-row"><span class="pj-h">Job protection</span><span class="pj-p">A legal <u>right</u> to take time off and to return to your job afterwards. You only get it after 12 months with the same employer.</span></span><span class="pj-row"><span class="pj-h">Paid parental leave</span><span class="pj-p">A government <u>payment</u> while you&rsquo;re off work. You qualify if you worked one day a week for <a href="docs/submission-27-heron-baird.pdf" target="_blank" rel="noopener" class="stat-link">10&nbsp;of&nbsp;the&nbsp;13&nbsp;months</a> before the birth.</span></span><span class="pj-row pj-gap"><span class="pj-p">So a woman can qualify for the payment and still have no right to take the leave.</span></span></span></span></div>
+<div class="pj-bar"><a class="pj-cta" href="#support">Sign the petition</a><span class="pj"><button type="button" class="pj-btn" id="pj-toggle" aria-expanded="false" aria-controls="pj-panel"><span class="pj-bt">Job protection vs paid parental leave: what&rsquo;s the difference?</span><span class="pj-ctl" aria-hidden="true"></span><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M8 3v10M3 8h10" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg></button><span class="pj-panel" id="pj-panel"><span class="pj-row pj-def"><span class="pj-h">Job protection</span><span class="pj-lead">The legal <u>right</u> to take unpaid leave and return to your job.</span><span class="pj-p">The 12-month rule applies here. You generally need 12 months with the same employer before the birth (regular casuals can count).</span></span><span class="pj-row pj-def"><span class="pj-h">Paid parental leave</span><span class="pj-lead">A government <u>payment</u> while you&rsquo;re off work.</span><span class="pj-p">It has its own, separate work test: at least 330 hours in <a href="https://www.servicesaustralia.gov.au/work-requirements-for-parental-leave-pay-for-child-born-or-adopted-from-1-july-2023" target="_blank" rel="noopener" class="stat-link">10&nbsp;of&nbsp;the&nbsp;13&nbsp;months</a> before the birth, plus income and residency rules. Up to 26 weeks for births from 1&nbsp;July&nbsp;2026.</span></span><span class="pj-row pj-gap"><span class="pj-h">The takeaway</span><span class="pj-p">Qualifying for the payment doesn&rsquo;t automatically mean you have a right to take the leave. Someone can pass the work test for pay and still have no legal right to take the leave if they&rsquo;ve been with their employer for under 12&nbsp;months.</span></span></span></span></div>
 <div class="stat6-band"><div class="stat6-in"><div class="s6-box"><em>More than</em><b>1 in 6</b></div><p id="fn-1a"><strong>employed Australian women have been in their job for <a class="lb-srclink" href="#src-1">less than 12 months</a></strong>.</p></div></div>
 
 <section class="band band-cream" id="compare" aria-labelledby="compare-h">
@@ -2636,4 +2636,45 @@ if(window.ResizeObserver){var p=document.querySelector('section#problem p.gl2-au
 <script>(function(){function al(){var p=document.querySelector('section#experts p.lead-b'),d=p&&p.querySelector('.due');if(!d)return;var els=p.querySelectorAll('.s6-box em,.s6-box b');els.forEach(function(e){e.style.setProperty('margin-left','0px','important')});p.querySelectorAll('.lb-h2,.lb-d').forEach(function(e){e.style.removeProperty('margin-right')});if(innerWidth<861)return;var dr=d.getBoundingClientRect().right;p.querySelectorAll('.lb-h2,.lb-d').forEach(function(e){e.style.setProperty('margin-right','0px','important');var cr=e.getBoundingClientRect().right;e.style.setProperty('margin-right',Math.max(0,Math.round(cr-dr))+'px','important')});els.forEach(function(e){var r=document.createRange();r.selectNodeContents(e);var c=r.getBoundingClientRect();e.style.setProperty('margin-left',Math.round(dr-c.right)+'px','important')})}
 addEventListener('load',al);addEventListener('resize',al);if(document.fonts&&document.fonts.ready)document.fonts.ready.then(al);setTimeout(al,600);setTimeout(al,1800)})();</script>
 <style>/* header curve: the white to the left of the "Only Australia" box is painted by the box itself (clipped by the same curve), not by a separate ::before, so there is no hairline seam where they meet */@media (min-width:861px){html body section#problem p.gl2-aus::before{display:none!important}html body section#problem p.gl2-aus{box-shadow:0 0 0 100vmax #fff!important}}</style>
+<style>/* job protection vs paid parental leave bar + panel */
+html body .pj-bar #pj-toggle .pj-bt{margin-right:auto!important;flex:0 1 auto!important}
+html body .pj-bar #pj-toggle .pj-ctl{flex:0 0 auto;font-size:14px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:#f7b09c;padding-left:16px}
+html body .pj-bar #pj-toggle .pj-ctl::after{content:"Details"}
+html body .pj-bar #pj-toggle[aria-expanded="true"] .pj-ctl::after{content:"Close"}
+html body .pj-bar #pj-toggle svg{box-sizing:border-box!important;flex:0 0 auto;width:44px!important;height:44px!important;padding:12px;border:2px solid #f5e9d7;border-radius:50%;margin-left:14px;transition:background .15s,color .15s,transform .2s}
+html body .pj-bar #pj-toggle:hover svg,html body .pj-bar #pj-toggle:focus-visible svg{background:#f5e9d7;color:#000}
+html body .pj-bar #pj-toggle:hover .pj-bt{text-decoration:none!important}
+html body .pj-bar #pj-panel .pj-row{display:flex!important;flex-direction:column;margin:0!important}
+html body .pj-bar #pj-panel .pj-h{font-size:16px!important;font-weight:800!important;letter-spacing:.1em!important;color:#f7b09c!important;margin:0 0 10px!important}
+html body .pj-bar #pj-panel .pj-lead{display:block;font-size:clamp(20px,1.7vw,24px);line-height:1.25;font-weight:800;color:#fff;margin:0 0 12px}
+html body .pj-bar #pj-panel .pj-lead u{text-decoration:none;color:#f7b09c}
+html body .pj-bar #pj-panel .pj-p{display:block;font-size:clamp(17px,1.35vw,19px)!important;line-height:1.55!important;font-weight:500;color:#f5e9d7;max-width:42ch}
+html body .pj-bar #pj-panel .pj-p a{color:#fff;text-decoration:underline;text-underline-offset:3px}
+html body .pj-bar #pj-panel .pj-gap{background:#f5e9d7;color:#3d2438;border-left:6px solid #e8826a;padding:clamp(20px,2vw,28px) clamp(22px,2.2vw,32px);justify-content:center;position:relative}
+html body .pj-bar #pj-panel .pj-gap .pj-h{color:#a93a22!important}
+html body .pj-bar #pj-panel .pj-gap .pj-p{color:#3d2438!important;font-weight:700!important;max-width:none}
+@media (min-width:761px){
+html body .pj-bar .pj.pj-open #pj-panel,html:not(.acc-js) body .pj-bar #pj-panel{grid-template-columns:minmax(0,1fr) minmax(0,1.1fr) minmax(0,1fr)!important;gap:clamp(30px,3.4vw,56px)!important;align-items:stretch!important;box-sizing:border-box!important;padding:clamp(26px,2.6vw,38px) var(--pj-x,clamp(24px,5vw,80px)) clamp(30px,3vw,46px)!important}
+html body .pj-bar #pj-panel .pj-def+.pj-def{border-left:1px solid rgba(245,233,215,.28);padding-left:clamp(30px,3.4vw,56px)}
+html body .pj-bar #pj-panel .pj-gap::before{content:"\2192";position:absolute;left:-24px;top:50%;transform:translate(-50%,-50%);width:32px;height:32px;border-radius:50%;background:#e8826a;color:#000;font-weight:800;font-size:18px;line-height:32px;text-align:center}
+}
+@media (max-width:760px){
+html body .pj-bar .pj.pj-open #pj-panel,html:not(.acc-js) body .pj-bar #pj-panel{grid-template-columns:1fr!important;gap:22px!important;padding:20px 20px 28px!important;box-sizing:border-box!important}
+html body .pj-bar #pj-panel .pj-def+.pj-def{border-top:1px solid rgba(245,233,215,.28);padding-top:22px}
+html body .pj-bar #pj-toggle .pj-ctl{display:none}
+html body .pj-bar #pj-toggle svg{width:38px!important;height:38px!important;padding:10px;margin-left:10px}
+html body .pj-bar #pj-panel .pj-p{max-width:none}
+}
+</style>
+<script>/* job protection bar: the headline fits on one line on desktop (font shrinks only as much as needed); panel lines up with the page content */
+(function(){var b=document.getElementById("pj-toggle");if(!b)return;var t=b.querySelector(".pj-bt");if(!t)return;
+function fit(){try{t.style.removeProperty("white-space");t.style.removeProperty("font-size");var d=document.documentElement.style,ref=document.querySelector("section#problem p.gl2-aus");
+if(innerWidth<861){d.removeProperty("--pj-x");return}
+if(ref){d.setProperty("--pj-x",Math.max(24,Math.round(ref.getBoundingClientRect().left))+"px")}
+t.style.setProperty("white-space","nowrap","important");
+var cs=getComputedStyle(b),content=b.clientWidth-parseFloat(cs.paddingLeft)-parseFloat(cs.paddingRight),others=0,kids=b.children;
+for(var i=0;i<kids.length;i++){if(kids[i]===t)continue;var m=getComputedStyle(kids[i]);others+=kids[i].getBoundingClientRect().width+(parseFloat(m.marginLeft)||0)+(parseFloat(m.marginRight)||0)}
+var gap=parseFloat(cs.columnGap)||0,avail=content-others-gap*(kids.length-1)-12,r=document.createRange();r.selectNodeContents(t);var w=r.getBoundingClientRect().width,fs=parseFloat(getComputedStyle(t).fontSize);
+if(w>avail&&avail>0){t.style.setProperty("font-size",Math.max(13,Math.floor(fs*avail/w*10)/10)+"px","important")}}catch(e){}}
+addEventListener("load",function(){fit();setTimeout(fit,300)});addEventListener("resize",fit);if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fit);try{new ResizeObserver(fit).observe(document.documentElement)}catch(e){}b.addEventListener("click",function(){setTimeout(fit,0)});setTimeout(fit,100);fit()})();</script>
 </body></html>
