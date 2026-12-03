@@ -2687,4 +2687,5 @@ addEventListener("load",function(){fit();setTimeout(fit,300)});addEventListener(
 if(innerWidth<861){["font-size","line-height","margin-top"].forEach(function(p){l.style.removeProperty(p)});return}
 var F=parseFloat(getComputedStyle(n).fontSize),fs=.2325*F;l.style.setProperty("font-size",fs.toFixed(2)+"px","important");l.style.setProperty("line-height","1.2","important");l.style.setProperty("margin-top",(.012*F).toFixed(2)+"px","important");l.style.setProperty("padding-top","0","important")}
 addEventListener("load",function(){f();setTimeout(f,300)});addEventListener("resize",f);if(document.fonts&&document.fonts.ready)document.fonts.ready.then(f);try{new ResizeObserver(f).observe(document.documentElement)}catch(e){}f()})();</script>
+<style>/* nudge "More than" up a little (desktop) */@media (min-width:861px){html body section#experts p.lead-b .stat6-in .s6-box em:first-child{translate:0 calc(-1 * clamp(12px,1.4vw,30px))!important}}</style>
 </body></html>
