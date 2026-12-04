@@ -2578,7 +2578,7 @@ html body .lead-b #fn-1a-d{margin-top:0!important}
 }
 @media (min-width:861px){html body section#experts p.lead.lead-b .lb-h .lb-s6{margin-left:3.6vw!important}}
 @media (min-width:861px){html body section#experts p.lead.lead-b .lb-h .lb-s6 .s6-box{align-items:flex-start!important}
-html body section#experts p.lead.lead-b .lb-h .lb-s6 .s6-box b{font-size:clamp(84px,13.4vw,215px)!important;margin-top:-.6vw!important;margin-bottom:0!important}
+html body section#experts p.lead.lead-b .lb-h .lb-s6 .s6-box b{font-size:clamp(74px,11.8vw,189px)!important;margin-top:-.6vw!important;margin-bottom:0!important}
 html body section#experts p.lead.lead-b .lb-h .lb-s6 .s6-box em:first-child{font-size:clamp(30px,4.6vw,90px)!important}}
 @media (min-width:861px){html body section#experts p.lead.lead-b .lb-h2,html body section#experts p.lead.lead-b .lb-d,html body section#experts p.lead.lead-b .lb-a{text-align:right!important}}
 html body section#experts p.lead.lead-b .in-br2{display:none}
@@ -2932,4 +2932,20 @@ html body header#top .hdr-share .sh-i:hover,html body header#top .hdr-share .sh-
 html body header#top .hdr-share .sh-i:focus-visible{outline:3px solid #000;outline-offset:2px}
 }
 </style>
+<script>/* desktop: the dad photo has one straight diagonal edge (no curve); the line is fitted so the text never touches it */(function(){
+var Q='section#experts p.lead.lead-b',mine='',busy=false;
+function apply(){busy=false;var p=document.querySelector(Q),i=p&&p.querySelector('.lb-img');if(!i||innerWidth<861)return;
+var cp=i.style.getPropertyValue('clip-path');if(!cp||cp===mine)return;
+var ir=i.getBoundingClientRect(),W=ir.width,H=ir.height;if(W<50||H<50||H<=12)return;
+var pts=cp.replace(/^polygon\(|\)$/g,'').split(',').map(function(q){var m=q.trim().split(/\s+/);return[parseFloat(m[0])/100*W,m[1].indexOf('%')>0?parseFloat(m[1])/100*H:parseFloat(m[1])]});
+var xb=-1;pts.forEach(function(q){if(q[1]>=H*.995&&q[0]>xb)xb=q[0]});if(xb<0)return;
+var g=Math.max(16,Math.min(30,innerWidth*.014)),k=1e9,tw=document.createTreeWalker(p,NodeFilter.SHOW_TEXT,null),n,r=document.createRange();
+while(n=tw.nextNode()){if(!n.nodeValue.trim()||i.contains(n))continue;r.selectNodeContents(n);[].forEach.call(r.getClientRects(),function(c){if(c.width<2||c.height<2)return;var l=c.left-ir.left,t=c.top-ir.top;if(H-t>1)k=Math.min(k,(l-g-xb)/(H-t))})}
+if(k>1e8||k<0)return;var xt=xb+k*H,poly;
+if(xt<=W)poly='0px 0px,'+xt+'px 0px,'+xb+'px '+H+'px,0px '+H+'px';
+else{var y0=(xb+k*H-W)/k;y0=H-(W-xb)/k;poly='0px 0px,'+W+'px 0px,'+W+'px '+y0+'px,'+xb+'px '+H+'px,0px '+H+'px'}
+mine='polygon('+poly+')';i.style.setProperty('clip-path',mine,'important');i.style.setProperty('shape-outside',mine+' border-box','important')}
+function sched(){if(busy)return;busy=true;requestAnimationFrame(apply)}
+function init(){var i=document.querySelector(Q+' .lb-img');if(!i)return;new MutationObserver(sched).observe(i,{attributes:true,attributeFilter:['style']});sched()}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init);else init();window.addEventListener('load',function(){setTimeout(sched,3000)})})();</script>
 </body></html>
