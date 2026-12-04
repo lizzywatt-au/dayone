@@ -2942,7 +2942,7 @@ function xat(y){for(var k=1;k<pts.length;k++){var a=pts[k-1],b=pts[k];if(b[1]>=y
 var y0=H*.2,y1=H*.34,x0=xat(y0),x1=xat(y1);if(x0==null||x1==null)return;
 var s=(x0-x1)/(y1-y0);if(!(s>0))return;
 var np=[],topx=x0+s*y0;
-if(topx<=W)np.push([topx,0]);else{np.push([W,0]);np.push([W,y0-(W-x0)/s])}
+if(topx<=W)np.push([topx,0]);else{var T=[W,0],P=[x0,y0],L=y0*.5,cx=x0+s*L;if(cx>W)L=(W-x0)/s;var C2=[x0+s*L,y0-L],C1=[T[0]+(P[0]-T[0])*.33,T[1]+(P[1]-T[1])*.33];for(var u=0;u<=20;u++){var t=u/20,q=1-t;np.push([q*q*q*T[0]+3*q*q*t*C1[0]+3*q*t*t*C2[0]+t*t*t*P[0],q*q*q*T[1]+3*q*q*t*C1[1]+3*q*t*t*C2[1]+t*t*t*P[1]])}np.pop()}
 np.push([x0,y0]);var f=0;while(f<pts.length&&pts[f][1]<=y0)f++;for(var z=f;z<pts.length;z++)np.push(pts[z]);
 /* keep the left/bottom closure of the original polygon */
 var poly=np.map(function(q){return q[0]+'px '+q[1]+'px'}).join(',');
