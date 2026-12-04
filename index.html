@@ -1062,7 +1062,7 @@ html body section#experts div#economy.biz p.bz2-k{color:#253e38!important;font-s
   </div>
   <span class="acc-cards"><button type="button" class="acc-card c1" id="cmp-toggle" aria-expanded="false" aria-controls="compare rights"><span class="acc-txt"><span class="acc-t">We compared the <strong>parental leave service test</strong> across 53 countries</span></span><span class="acc-i"><span class="acc-l">Click here to see how we compare</span><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M8 3v10M3 8h10" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg></span></button></span>
   <div class="gl2-row ca-row">
-   <span class="acc-cards"><button type="button" class="acc-card c1 ca-toggle" id="ca-toggle" aria-expanded="false" aria-controls="ca-body"><span class="acc-txt"><span class="acc-t">Canada and the US vary by state or province</span></span><span class="acc-i"><span class="acc-l">See their laws</span><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M8 3v10M3 8h10" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg></span></button></span>
+   <span class="acc-cards"><button type="button" class="acc-card c1 ca-toggle" id="ca-toggle" aria-expanded="false" aria-controls="ca-body"><span class="acc-txt"><span class="acc-t"><span class="dt-only">Canada and the US vary by state or province</span><span class="ph-only">Laws in Canada and the US vary</span></span></span><span class="acc-i"><span class="acc-l">See their laws</span><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M8 3v10M3 8h10" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg></span></button></span>
    <div class="ca-body" id="ca-body" hidden>
    <div class="gl2-stats" role="list">
     <div class="gl2-stat" role="listitem"><b>99.7%</b><i class="gl2-bar" aria-hidden="true"><u style="width:99.7%"></u></i><span>of Canadians live where the wait is shorter than 12 months, and <strong>40% in places with day one leave</strong></span></div>
@@ -3090,5 +3090,17 @@ html body header#top .hdr-share .sh-i svg:not(#x){width:26px!important;height:26
 </style>
 <style>/* phone: "Is it the worst in the world?" on one line */
 @media (max-width:860px){html body #problem h2.gl-h:not(#x){font-size:min(40px,calc((100vw - 36px) / 14.8))!important;white-space:nowrap!important}}
+</style>
+<style>/* phone: no orange bar under the purple pills - just a plus on the right of the box */
+@media (max-width:860px){
+html body #problem .acc-card:not(#x){position:relative!important}
+html body #problem .acc-card .acc-txt:not(#x){padding-right:62px!important}
+html body #problem .acc-card .acc-i:not(#x){position:absolute!important;right:18px!important;top:50%!important;bottom:auto!important;left:auto!important;transform:translateY(-50%)!important;width:auto!important;min-height:0!important;height:auto!important;padding:0!important;margin:0!important;background:transparent!important;display:flex!important;align-items:center;justify-content:center}
+html body #problem .acc-card .acc-i .acc-l:not(#x){position:absolute!important;width:1px!important;height:1px!important;overflow:hidden!important;clip:rect(0 0 0 0)!important;white-space:nowrap!important;margin:-1px!important;padding:0!important}
+html body #problem .acc-card .acc-i svg:not(#x){width:26px!important;height:26px!important;color:#fff!important}
+}
+</style>
+<style>/* phone: tighter white space around the "Only Australia" text */
+@media (max-width:860px){html body #problem .gl2-aus:not(#x){padding-top:64px!important;padding-bottom:22px!important}}
 </style>
 </body></html>
