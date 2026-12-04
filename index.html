@@ -3103,4 +3103,8 @@ html body #problem .acc-card .acc-i svg:not(#x){width:26px!important;height:26px
 <style>/* phone: tighter white space around the "Only Australia" text */
 @media (max-width:860px){html body #problem .gl2-aus:not(#x){padding-top:64px!important;padding-bottom:22px!important}}
 </style>
+<style>/* desktop: "Mind the gap" uses the same text size as the other bar text */
+@media (min-width:861px){html body #statement .cmp .cmp-gap span:not(#x){font-size:var(--bar-fs,inherit)!important;letter-spacing:var(--bar-ls,inherit)!important}}
+</style>
+<script>(function(){function f(){try{var b=document.querySelector("#statement .cmp-9 .mk strong"),r=document.documentElement;if(!b)return;var c=getComputedStyle(b);r.style.setProperty("--bar-fs",c.fontSize);r.style.setProperty("--bar-ls",c.letterSpacing)}catch(e){}}f();addEventListener("resize",f);addEventListener("load",f);setTimeout(f,800);if(document.fonts&&document.fonts.ready)document.fonts.ready.then(f)})();</script>
 </body></html>
