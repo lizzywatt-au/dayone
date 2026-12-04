@@ -3021,4 +3021,8 @@ html body #support .st-q:not(#x),html body #support .st-eyebrow:not(#x){max-widt
 html body #support .st-body:not(#x){background:#fff!important;box-shadow:none!important;clip-path:none!important;border:2px solid #253e38!important;border-radius:0!important;padding:clamp(24px,3vw,40px)!important;margin-top:clamp(16px,2vw,24px)!important;box-sizing:border-box!important}
 html body #support .st-body .st-p:not(#x){max-width:none!important;margin-left:0!important;margin-right:0!important}
 html body #support .st-body .st-p:last-child:not(#x){margin-bottom:0!important}}</style>
+<style>/* desktop >=1500px: the black bar is exactly as wide as the pill block above it and lines up with it; the slogan stays at the left */
+@media (min-width:1500px){html body header#top .hdr-share:not(#x){width:var(--nav-w,509px)!important;justify-content:space-between!important;box-sizing:border-box}
+html body header#top .hdr-share .hdr-cta:not(#x){margin-right:0!important}}</style>
+<script>(function(){function f(){var n=document.querySelector('header#top .topbar .nav');if(!n||innerWidth<1500){document.documentElement.style.removeProperty('--nav-w');return}var r=n.getBoundingClientRect();if(r.width>0)document.documentElement.style.setProperty('--nav-w',Math.round(r.width)+'px')}addEventListener('load',function(){setTimeout(f,100)});addEventListener('resize',f);if(document.fonts&&document.fonts.ready)document.fonts.ready.then(f);setTimeout(f,300);setTimeout(f,1200)})();</script>
 </body></html>
