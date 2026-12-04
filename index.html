@@ -2932,4 +2932,22 @@ html body header#top .hdr-share .sh-i:hover,html body header#top .hdr-share .sh-
 html body header#top .hdr-share .sh-i:focus-visible{outline:3px solid #000;outline-offset:2px}
 }
 </style>
+<script>/* desktop: the top of the photo edge is a straight line (no hook); the rest keeps its curve */(function(){
+var Q='section#experts p.lead.lead-b',mine='',busy=false;
+function apply(){busy=false;var p=document.querySelector(Q),i=p&&p.querySelector('.lb-img');if(!i||innerWidth<861)return;
+var cp=i.style.getPropertyValue('clip-path');if(!cp||cp===mine)return;
+var ir=i.getBoundingClientRect(),W=ir.width,H=ir.height;if(W<50||H<100)return;
+var pts=cp.replace(/^polygon\(|\)$/g,'').split(',').map(function(q){var m=q.trim().split(/\s+/);return[parseFloat(m[0])/100*W,m[1].indexOf('%')>0?parseFloat(m[1])/100*H:parseFloat(m[1])]});
+function xat(y){for(var k=1;k<pts.length;k++){var a=pts[k-1],b=pts[k];if(b[1]>=y&&b[1]>a[1])return a[0]+(b[0]-a[0])*(y-a[1])/(b[1]-a[1])}return null}
+var y0=H*.2,y1=H*.34,x0=xat(y0),x1=xat(y1);if(x0==null||x1==null)return;
+var s=(x0-x1)/(y1-y0);if(!(s>0))return;
+var np=[],topx=x0+s*y0;
+if(topx<=W)np.push([topx,0]);else{np.push([W,0]);np.push([W,y0-(W-x0)/s])}
+np.push([x0,y0]);var f=0;while(f<pts.length&&pts[f][1]<=y0)f++;for(var z=f;z<pts.length;z++)np.push(pts[z]);
+/* keep the left/bottom closure of the original polygon */
+var poly=np.map(function(q){return q[0]+'px '+q[1]+'px'}).join(',');
+var m0='polygon('+poly+')';i.style.setProperty('clip-path',m0,'important');i.style.setProperty('shape-outside',m0+' border-box','important');mine=i.style.getPropertyValue('clip-path')}
+function sched(){if(busy)return;busy=true;requestAnimationFrame(apply)}
+function init(){var i=document.querySelector(Q+' .lb-img');if(!i)return;new MutationObserver(sched).observe(i,{attributes:true,attributeFilter:['style']});sched()}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init);else init();window.addEventListener('load',function(){setTimeout(sched,3000)})})();</script>
 </body></html>
