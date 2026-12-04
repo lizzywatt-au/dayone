@@ -3037,4 +3037,25 @@ html body header#top .hdr-share .sh-i:not(#x){width:40px!important;height:40px!i
 html body header#top .hdr-share .sh-i svg:not(#x){width:84%!important;height:84%!important}
 html body header#top .hdr-share .sh-i svg path[stroke]:not(#x){stroke-width:2.4!important}}
 </style>
+<style>/* phone header: big logo, slogan on one line, 2x2 pills, then the full-width black share bar */
+@media (max-width:860px){
+html body header#top:not(#x){display:flex!important;flex-direction:column!important;padding:22px 18px 0!important}
+html body header#top .wrap.hero3-top:not(#x),html body header#top .topbar:not(#x),html body header#top .hero3-grid:not(#x),html body header#top .hero3-l:not(#x){display:contents!important}
+html body header#top .topbar a.logo:not(#x){order:1;display:block!important;width:100%!important;max-width:none!important;margin:0 0 14px!important}
+html body header#top .topbar a.logo svg:not(#x){width:100%!important;height:auto!important;display:block}
+html body header#top h1.hero-line:not(#x){order:2;white-space:nowrap!important;margin:0 0 16px!important;max-width:none!important;font-size:var(--sl-fs,22px)!important;line-height:1.15!important}
+html body header#top nav.nav:not(#x){order:3;display:grid!important;grid-template-columns:1fr 1fr!important;gap:10px!important;width:100%!important;max-width:none!important;margin:0 0 10px!important;padding:0!important}
+html body header#top nav.nav a:not(#x){display:flex!important;align-items:center;justify-content:center;box-sizing:border-box;min-height:48px;padding:8px 6px!important;font-size:13.5px!important;font-weight:700!important;text-align:center;border-radius:999px!important;white-space:nowrap;width:auto!important;margin:0!important;order:0!important;grid-column:auto!important}
+html body header#top nav.nav a.nav-cta:not(#x){display:none!important}
+html body header#top .hdr-share:not(#x){order:4;display:flex!important;position:static!important;transform:none!important;width:100%!important;box-sizing:border-box;align-items:center;justify-content:flex-start!important;background:#000!important;border-radius:0!important;padding:10px 14px!important;min-height:54px;gap:6px!important;margin:0 0 18px!important}
+html body header#top .hdr-share .hdr-cta:not(#x){display:block!important;flex:1 1 auto;margin:0 6px 0 0!important;padding:0!important;background:transparent!important;color:#fff!important;font-size:14px!important;font-weight:700!important;line-height:1.2!important;text-align:left;white-space:normal;text-decoration:none!important}
+html body header#top .hdr-share .sh-i:not(#x){display:inline-flex!important;flex:0 0 auto;width:32px!important;height:32px!important;background:transparent!important;color:#fff!important;align-items:center;justify-content:center}
+html body header#top .hdr-share .sh-i svg:not(#x){width:84%!important;height:84%!important}
+html body header#top .hdr-share .sh-i svg path[stroke]:not(#x){stroke-width:2.4!important}
+@media (max-width:380px){html body header#top nav.nav a:not(#x){font-size:12.5px!important;padding:8px 4px!important;white-space:normal!important;line-height:1.15}}
+html body header#top .hero-ask:not(#x){order:6}
+html body header#top .hero3-photo:not(#x){order:5;margin-left:-18px!important;margin-right:-18px!important;width:auto!important}
+}
+</style>
+<script>(function(){function f(){var h=document.querySelector("header#top h1.hero-line"),r=document.documentElement;if(!h)return;r.style.removeProperty("--sl-fs");if(innerWidth>860)return;var w=h.parentElement.getBoundingClientRect().width||(innerWidth-36);var a=Math.min(w,innerWidth-36);var fs=parseFloat(getComputedStyle(h).fontSize),sw=h.scrollWidth;if(!sw)return;r.style.setProperty("--sl-fs",(fs*a/sw*0.99).toFixed(2)+"px")}addEventListener("load",function(){f();setTimeout(f,400);setTimeout(f,1500)});addEventListener("resize",f);if(document.fonts&&document.fonts.ready)document.fonts.ready.then(f);f()})();</script>
 </body></html>
