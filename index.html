@@ -2932,21 +2932,24 @@ html body header#top .hdr-share .sh-i:hover,html body header#top .hdr-share .sh-
 html body header#top .hdr-share .sh-i:focus-visible{outline:3px solid #000;outline-offset:2px}
 }
 </style>
-<script>/* desktop: the top of the photo edge is a straight line (no hook); the rest keeps its curve */(function(){
+<script>/* desktop: the photo's edge is one long, smooth curve (the original curve, smoothed), kept clear of the text */(function(){
 var Q='section#experts p.lead.lead-b',mine='',busy=false;
 function apply(){busy=false;var p=document.querySelector(Q),i=p&&p.querySelector('.lb-img');if(!i||innerWidth<861)return;
 var cp=i.style.getPropertyValue('clip-path');if(!cp||cp===mine)return;
 var ir=i.getBoundingClientRect(),W=ir.width,H=ir.height;if(W<50||H<100)return;
 var pts=cp.replace(/^polygon\(|\)$/g,'').split(',').map(function(q){var m=q.trim().split(/\s+/);return[parseFloat(m[0])/100*W,m[1].indexOf('%')>0?parseFloat(m[1])/100*H:parseFloat(m[1])]});
-function xat(y){for(var k=1;k<pts.length;k++){var a=pts[k-1],b=pts[k];if(b[1]>=y&&b[1]>a[1])return a[0]+(b[0]-a[0])*(y-a[1])/(b[1]-a[1])}return null}
-var y0=H*.2,y1=H*.34,x0=xat(y0),x1=xat(y1);if(x0==null||x1==null)return;
-var s=(x0-x1)/(y1-y0);if(!(s>0))return;
-var np=[],topx=x0+s*y0;
-if(topx<=W)np.push([topx,0]);else{var T=[W,0],P=[x0,y0],L=y0*.5,cx=x0+s*L;if(cx>W)L=(W-x0)/s;var C2=[x0+s*L,y0-L],C1=[T[0]+(P[0]-T[0])*.33,T[1]+(P[1]-T[1])*.33];for(var u=0;u<=20;u++){var t=u/20,q=1-t;np.push([q*q*q*T[0]+3*q*q*t*C1[0]+3*q*t*t*C2[0]+t*t*t*P[0],q*q*q*T[1]+3*q*q*t*C1[1]+3*q*t*t*C2[1]+t*t*t*P[1]])}np.pop()}
-np.push([x0,y0]);var f=0;while(f<pts.length&&pts[f][1]<=y0)f++;for(var z=f;z<pts.length;z++)np.push(pts[z]);
-/* keep the left/bottom closure of the original polygon */
-var poly=np.map(function(q){return q[0]+'px '+q[1]+'px'}).join(',');
-var m0='polygon('+poly+')';i.style.setProperty('clip-path',m0,'important');i.style.setProperty('shape-outside',m0+' border-box','important');mine=i.style.getPropertyValue('clip-path')}
+var e=0;while(e<pts.length-1&&pts[e][1]<H*.995)e++;if(e<8)return;
+var cv=pts.slice(0,e+1);
+function xat(y){for(var k=1;k<cv.length;k++){var a=cv[k-1],b=cv[k];if(b[1]>=y){var d=b[1]-a[1];return d<=0?b[0]:a[0]+(b[0]-a[0])*(y-a[1])/d}}return cv[cv.length-1][0]}
+var N=80,xs=[],k;for(k=0;k<=N;k++)xs.push(xat(H*k/N));
+var x0=xs[0],xe=xs[N];
+function X(k){return k<0?2*x0-xs[-k]:k>N?2*xe-xs[2*N-k]:xs[k]}
+var sg=N*.14,R=Math.ceil(sg*3),sm=[];
+for(k=0;k<=N;k++){var sw=0,sv=0;for(var j=-R;j<=R;j++){var w=Math.exp(-j*j/(2*sg*sg));sw+=w;sv+=w*X(k+j)}sm.push(sv/sw)}
+var g=Math.max(16,Math.min(30,innerWidth*.014)),shift=0,tw=document.createTreeWalker(p,NodeFilter.SHOW_TEXT,null),n,r=document.createRange();
+while(n=tw.nextNode()){if(!n.nodeValue.trim()||i.contains(n))continue;r.selectNodeContents(n);[].forEach.call(r.getClientRects(),function(c){if(c.width<2||c.height<2)return;var l=c.left-ir.left,t=c.top-ir.top,bt=t+c.height,mx=-1e9;for(var q=0;q<=N;q++){var y=H*q/N;if(y>=t-H/N&&y<=bt+H/N)mx=Math.max(mx,sm[q])}if(mx>-1e8)shift=Math.max(shift,mx+g-l)})}
+var out=['0px 0px'];for(k=0;k<=N;k++){out.push(Math.min(W,sm[k]-shift)+'px '+(H*k/N)+'px')}out.push('0px '+H+'px');
+var m0='polygon('+out.join(',')+')';i.style.setProperty('clip-path',m0,'important');i.style.setProperty('shape-outside',m0+' border-box','important');mine=i.style.getPropertyValue('clip-path')}
 function sched(){if(busy)return;busy=true;requestAnimationFrame(apply)}
 function init(){var i=document.querySelector(Q+' .lb-img');if(!i)return;new MutationObserver(sched).observe(i,{attributes:true,attributeFilter:['style']});sched()}
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init);else init();window.addEventListener('load',function(){setTimeout(sched,3000)})})();</script>
