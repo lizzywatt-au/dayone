@@ -3129,4 +3129,10 @@ html body .stat6-band .stat6-in:not(#x){align-items:center!important}}</style>
 <script>(function(){function f(){try{var a=document.querySelector('section#experts p.lead.lead-b .lb-a'),d=a&&a.querySelector('.lb-d');if(!a||!d)return;a.style.removeProperty('--lbf');if(innerWidth<1100)return;function over(){var br=d.getBoundingClientRect().right,r=document.createRange(),m=0;r.selectNodeContents(d);var q=r.getClientRects();for(var i=0;i<q.length;i++)m=Math.max(m,q[i].right);return m-br}var z=1;for(var n=0;n<45&&over()>.5;n++){z=Math.round((z-.01)*100)/100;a.style.setProperty('--lbf',z)}}catch(e){}}f();addEventListener('load',f);addEventListener('resize',f);if(document.fonts&&document.fonts.ready)document.fonts.ready.then(f)})();</script>
 <style>/* phone: the "ALMOST 1 in 5" unit a little wider (scaled as one block) */@media (max-width:860px){html body .stat6-band .s6-box:not(#x){zoom:1.085!important}html body .stat6-band .stat6-in:not(#x){column-gap:9px!important;gap:9px!important}}</style>
 <style>/* phone: tighter gaps between the "Almost 1 in 5" paragraphs */@media (max-width:860px){html body section#experts .stat6-band:not(#x){padding-bottom:8px!important}html body section#experts p.lead.lead-b:not(#x){row-gap:6px!important}html body section#experts p.lead.lead-b:not(#x) .lb-r{margin-top:-14px!important}html body section#experts p.lead.lead-b:not(#x) .lb-a{padding-top:10px!important}}</style>
+<style>/* phone: more consistent type scale — body copy 18px (pill boxes stay 17px), band text 15px, accordion headings 21px */@media (max-width:860px){
+html body header#top .hdr-cta:not(#x)::after{font-size:15px!important}
+html body section .lead-2:not(#x),html body section .gl2-aus:not(#x) span:not(.hu-au):not(.gl-ul),html body section .gl2-aus:not(#x){font-size:18px!important}
+html body p.ask-b:not(#x),html body p.st-p:not(#x){font-size:18px!important;line-height:1.4!important}
+html body b.w:not(#x){font-size:21px!important;line-height:1.2!important}
+}</style>
 </body></html>
