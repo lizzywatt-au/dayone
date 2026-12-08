@@ -3180,4 +3180,14 @@ html body #statement .cmp .cmp-12 .mk strong:not(#x),html body #statement .cmp .
 </style>
 <style>/* desktop: the green "1 Drop / 2 Extend / 3 Support" list text is the same size as the orange "Young mothers" text */
 @media (min-width:861px){html body #support .ask-d summary .ask-t:not(#x):not(#y){font-size:clamp(17px,1.5vw,23px)!important}}</style>
+<style>/* phones: the photo's top edge is straight (still full width), "It's when the baby is due." fills the screen width, and "due." is no longer orange */
+@media (max-width:760px){
+html body section#experts p.lead.lead-b img.lb-img:not(#x):not(#y){clip-path:none!important;margin-top:12px!important;height:calc(100vw * .64)!important}
+html body section#experts p.lead.lead-b .lb-r:not(#x) strong:not(#y){font-size:var(--pjf,calc((100vw - 36px) / 11.6))!important;white-space:nowrap!important;display:inline-block!important}
+html body section#experts p.lead.lead-b .lb-r:not(#x) strong .due:not(#y){color:inherit!important}
+}</style>
+<script>/* phones: size "It's when the baby is due." so it spans exactly the text column */
+(function(){function f(){var st=document.querySelector('p.lead-b .lb-r strong');if(!st)return;st.style.removeProperty('--pjf');if(window.innerWidth>760)return;var t=window.innerWidth-36;st.style.setProperty('--pjf','20px');var w=st.getBoundingClientRect().width;if(w>0){st.style.setProperty('--pjf',(20*t/w*0.995).toFixed(2)+'px')}}
+f();window.addEventListener('resize',f);window.addEventListener('load',f);if(document.fonts&&document.fonts.ready)document.fonts.ready.then(f)})();
+</script>
 </body></html>
