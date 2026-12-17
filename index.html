@@ -3190,4 +3190,6 @@ html body section#experts p.lead.lead-b .lb-r:not(#x) strong .due:not(#y){color:
 (function(){function f(){var st=document.querySelector('p.lead-b .lb-r strong');if(!st)return;st.style.removeProperty('--pjf');if(window.innerWidth>760)return;var t=window.innerWidth-36;st.style.setProperty('--pjf','20px');var w=st.getBoundingClientRect().width;if(w>0){st.style.setProperty('--pjf',(20*t/w*0.995).toFixed(2)+'px')}}
 f();window.addEventListener('resize',f);window.addEventListener('load',f);if(document.fonts&&document.fonts.ready)document.fonts.ready.then(f)})();
 </script>
+<style>/* phone: story paragraph text is the same size as the petition form text above it (15px) */
+@media (max-width:860px){html body #support .pt-stories .st-p:not(#x):not(#y),html body #support .pt-stories .st-more p:not(#x):not(#y){font-size:15px!important;line-height:1.4!important}}</style>
 </body></html>
